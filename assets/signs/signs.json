@@ -1,0 +1,4309 @@
+{
+ "version": 1,
+ "credit": "Tanzanian Sign Language Books 1 & 2, Deaf Child Worldwide",
+ "signs": [
+  {
+   "id": "sign_habari",
+   "sw": "Habari",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_habari.webp",
+   "source": "Book 1, p. 6"
+  },
+  {
+   "id": "sign_habari_ya_asubuhi",
+   "sw": "Habari ya asubuhi",
+   "en": [
+    "Good Morning"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_habari_ya_asubuhi.webp",
+   "source": "Book 1, p. 6"
+  },
+  {
+   "id": "sign_asubuhi",
+   "sw": "Asubuhi",
+   "en": [
+    "Morning"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_asubuhi.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_jioni",
+   "sw": "Jioni",
+   "en": [
+    "Evening"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jioni.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_usiku",
+   "sw": "Usiku",
+   "en": [
+    "Night"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_usiku.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_njema",
+   "sw": "Njema",
+   "en": [
+    "Fine"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_njema.webp",
+   "source": "Book 1, p. 7"
+  },
+  {
+   "id": "sign_salama",
+   "sw": "Salama",
+   "en": [
+    "Fine"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_salama.webp",
+   "source": "Book 1, p. 7"
+  },
+  {
+   "id": "sign_shikamoo",
+   "sw": "Shikamoo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_shikamoo.webp",
+   "source": "Book 1, p. 7"
+  },
+  {
+   "id": "sign_marahaba",
+   "sw": "Marahaba",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_marahaba.webp",
+   "source": "Book 1, p. 7"
+  },
+  {
+   "id": "sign_hujambo",
+   "sw": "Hujambo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_hujambo.webp",
+   "source": "Book 1, p. 7"
+  },
+  {
+   "id": "sign_amka_salama",
+   "sw": "Amka salama",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_amka_salama.webp",
+   "source": "Book 1, p. 7"
+  },
+  {
+   "id": "sign_samahani",
+   "sw": "Samahani",
+   "en": [
+    "Excuse me"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_samahani.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_pole",
+   "sw": "Pole",
+   "en": [
+    "Sorry"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_pole.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_ahsante",
+   "sw": "Ahsante",
+   "en": [
+    "Thank you"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ahsante.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_shukuru",
+   "sw": "Shukuru",
+   "en": [
+    "Appreciate"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_shukuru.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_tafadhali",
+   "sw": "Tafadhali",
+   "en": [
+    "Please"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_tafadhali.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_ubarikiwe",
+   "sw": "Ubarikiwe",
+   "en": [
+    "Be blessed"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ubarikiwe.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_omba",
+   "sw": "Omba",
+   "en": [
+    "Borrow",
+    "Beg"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_omba.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_saidia",
+   "sw": "Saidia",
+   "en": [
+    "Help"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_saidia.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_kupenda",
+   "sw": "Kupenda",
+   "en": [
+    "To Love"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kupenda.webp",
+   "source": "Book 1, p. 8"
+  },
+  {
+   "id": "sign_wewe_ni_nani",
+   "sw": "Wewe ni nani",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_wewe_ni_nani.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_nani",
+   "sw": "Nani",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nani.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_tafadhali_nisaidie",
+   "sw": "Tafadhali nisaidie",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_tafadhali_nisaidie.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_saidie",
+   "sw": "Saidie",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_saidie.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_nyumbani",
+   "sw": "Nyumbani",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nyumbani.webp",
+   "source": "Book 1, p. 39"
+  },
+  {
+   "id": "sign_nyumbani_kwenu_ni_wapi",
+   "sw": "Nyumbani kwenu ni wapi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nyumbani_kwenu_ni_wapi.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_kwenu",
+   "sw": "Kwenu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kwenu.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_wapi",
+   "sw": "Wapi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_wapi.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_kitabu",
+   "sw": "Kitabu",
+   "en": [
+    "Book"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kitabu.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_chako",
+   "sw": "Chako",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chako.webp",
+   "source": "Book 1, p. 9"
+  },
+  {
+   "id": "sign_baba",
+   "sw": "Baba",
+   "en": [
+    "Father"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_baba.webp",
+   "source": "Book 1, p. 10"
+  },
+  {
+   "id": "sign_mama",
+   "sw": "Mama",
+   "en": [
+    "Mother"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mama.webp",
+   "source": "Book 1, p. 10"
+  },
+  {
+   "id": "sign_babu",
+   "sw": "Babu",
+   "en": [
+    "Grandfather"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_babu.webp",
+   "source": "Book 1, p. 10"
+  },
+  {
+   "id": "sign_bibi",
+   "sw": "Bibi",
+   "en": [
+    "Grandmother"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_bibi.webp",
+   "source": "Book 1, p. 10"
+  },
+  {
+   "id": "sign_mjomba",
+   "sw": "Mjomba",
+   "en": [
+    "Uncle"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mjomba.webp",
+   "source": "Book 1, p. 16"
+  },
+  {
+   "id": "sign_shangazi",
+   "sw": "Shangazi",
+   "en": [
+    "Aunt"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_shangazi.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_binamu",
+   "sw": "Binamu",
+   "en": [
+    "Cousin"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_binamu.webp",
+   "source": "Book 1, p. 16"
+  },
+  {
+   "id": "sign_shemeji",
+   "sw": "Shemeji",
+   "en": [
+    "Brother-in-law"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_shemeji.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_wifi",
+   "sw": "Wifi",
+   "en": [
+    "Sister-in-law"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_wifi.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_mchumba",
+   "sw": "Mchumba",
+   "en": [
+    "Fiancée"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mchumba.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_baba_mdogo",
+   "sw": "Baba mdogo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_baba_mdogo.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_mama_mdogo",
+   "sw": "Mama mdogo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mama_mdogo.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_mkwe",
+   "sw": "Mkwe",
+   "en": [
+    "In-Law"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mkwe.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_mvulana",
+   "sw": "Mvulana",
+   "en": [
+    "Boy"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mvulana.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_msichana",
+   "sw": "Msichana",
+   "en": [
+    "Girl"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_msichana.webp",
+   "source": "Book 1, p. 11"
+  },
+  {
+   "id": "sign_mtoto",
+   "sw": "Mtoto",
+   "en": [
+    "Child"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mtoto.webp",
+   "source": "Book 1, p. 12"
+  },
+  {
+   "id": "sign_adui",
+   "sw": "Adui",
+   "en": [
+    "Enemy"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_adui.webp",
+   "source": "Book 1, p. 12"
+  },
+  {
+   "id": "sign_watoto",
+   "sw": "Watoto",
+   "en": [
+    "Children"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_watoto.webp",
+   "source": "Book 1, p. 12"
+  },
+  {
+   "id": "sign_rafiki",
+   "sw": "Rafiki",
+   "en": [
+    "Friend"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rafiki.webp",
+   "source": "Book 1, p. 12"
+  },
+  {
+   "id": "sign_baba_mkwe",
+   "sw": "Baba mkwe",
+   "en": [
+    "Mother to my in-law"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_baba_mkwe.webp",
+   "source": "Book 1, p. 12"
+  },
+  {
+   "id": "sign_mama_mkwe",
+   "sw": "Mama mkwe",
+   "en": [
+    "Father to my in-law"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mama_mkwe.webp",
+   "source": "Book 1, p. 12"
+  },
+  {
+   "id": "sign_sasa",
+   "sw": "Sasa",
+   "en": [
+    "Now"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_sasa.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_wewe",
+   "sw": "Wewe",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_wewe.webp",
+   "source": "Book 1, p. 13"
+  },
+  {
+   "id": "sign_mimi",
+   "sw": "Mimi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mimi.webp",
+   "source": "Book 1, p. 62"
+  },
+  {
+   "id": "sign_kaka",
+   "sw": "Kaka",
+   "en": [
+    "Brother"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kaka.webp",
+   "source": "Book 1, p. 16"
+  },
+  {
+   "id": "sign_dada",
+   "sw": "Dada",
+   "en": [
+    "Sister"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_dada.webp",
+   "source": "Book 1, p. 16"
+  },
+  {
+   "id": "sign_moja",
+   "sw": "moja",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_moja.webp",
+   "source": "Book 1, p. 20",
+   "value": "1"
+  },
+  {
+   "id": "sign_mbili",
+   "sw": "mbili",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_mbili.webp",
+   "source": "Book 1, p. 20",
+   "value": "2"
+  },
+  {
+   "id": "sign_tatu",
+   "sw": "tatu",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_tatu.webp",
+   "source": "Book 1, p. 20",
+   "value": "3"
+  },
+  {
+   "id": "sign_nne",
+   "sw": "nne",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_nne.webp",
+   "source": "Book 1, p. 20",
+   "value": "4"
+  },
+  {
+   "id": "sign_tano",
+   "sw": "tano",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_tano.webp",
+   "source": "Book 1, p. 20",
+   "value": "5"
+  },
+  {
+   "id": "sign_sita",
+   "sw": "sita",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_sita.webp",
+   "source": "Book 1, p. 20",
+   "value": "6"
+  },
+  {
+   "id": "sign_saba",
+   "sw": "saba",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_saba.webp",
+   "source": "Book 1, p. 20",
+   "value": "7"
+  },
+  {
+   "id": "sign_nane",
+   "sw": "nane",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_nane.webp",
+   "source": "Book 1, p. 20",
+   "value": "8"
+  },
+  {
+   "id": "sign_tisa",
+   "sw": "tisa",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_tisa.webp",
+   "source": "Book 1, p. 20",
+   "value": "9"
+  },
+  {
+   "id": "sign_kumi",
+   "sw": "kumi",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_kumi.webp",
+   "source": "Book 1, p. 20",
+   "value": "10"
+  },
+  {
+   "id": "sign_sifuri",
+   "sw": "sifuri",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_sifuri.webp",
+   "source": "Book 1, p. 20",
+   "value": "0"
+  },
+  {
+   "id": "sign_elfu",
+   "sw": "Elfu",
+   "en": [],
+   "kind": "number",
+   "file": "assets/signs/sign_elfu.webp",
+   "source": "Book 1, p. 20",
+   "value": "1000"
+  },
+  {
+   "id": "sign_jina",
+   "sw": "Jina",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_jina.webp",
+   "source": "Book 1, p. 21"
+  },
+  {
+   "id": "sign_langu",
+   "sw": "Langu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_langu.webp",
+   "source": "Book 1, p. 21"
+  },
+  {
+   "id": "sign_yangu",
+   "sw": "Yangu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_yangu.webp",
+   "source": "Book 1, p. 21"
+  },
+  {
+   "id": "sign_matunda",
+   "sw": "Matunda",
+   "en": [
+    "Fruit"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_matunda.webp",
+   "source": "Book 1, p. 22"
+  },
+  {
+   "id": "sign_chungwa",
+   "sw": "Chungwa",
+   "en": [
+    "Orange"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_chungwa.webp",
+   "source": "Book 1, p. 22"
+  },
+  {
+   "id": "sign_nazi",
+   "sw": "Nazi",
+   "en": [
+    "Coconut"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nazi.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_ndizi",
+   "sw": "Ndizi",
+   "en": [
+    "Banana"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ndizi.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_nanasi",
+   "sw": "Nanasi",
+   "en": [
+    "Pineapple"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nanasi.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_mbogamboga",
+   "sw": "Mbogamboga",
+   "en": [
+    "Vegetables"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mbogamboga.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_nyanya",
+   "sw": "Nyanya",
+   "en": [
+    "Tomato"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nyanya.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_kitunguu",
+   "sw": "Kitunguu",
+   "en": [
+    "Onion"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kitunguu.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_chumvi",
+   "sw": "Chumvi",
+   "en": [
+    "Salt"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_chumvi.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_sukari",
+   "sw": "Sukari",
+   "en": [
+    "Sugar"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_sukari.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_pilipili",
+   "sw": "Pilipili",
+   "en": [
+    "Pepper"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_pilipili.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_unga",
+   "sw": "Unga",
+   "en": [
+    "Flour"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_unga.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_mahindi",
+   "sw": "Mahindi",
+   "en": [
+    "Maize"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mahindi.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_mchele",
+   "sw": "Mchele",
+   "en": [
+    "Rice"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mchele.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_dagaa",
+   "sw": "Dagaa",
+   "en": [
+    "Silver fish"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_dagaa.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_mafuta_ya_taa",
+   "sw": "Mafuta ya taa",
+   "en": [
+    "Oil for lamp"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mafuta_ya_taa.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_sabuni",
+   "sw": "Sabuni",
+   "en": [
+    "Soap"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_sabuni.webp",
+   "source": "Book 1, p. 23"
+  },
+  {
+   "id": "sign_osha",
+   "sw": "Osha",
+   "en": [
+    "Osha nyanya sita unipatie."
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_osha.webp",
+   "source": "Book 1, p. 24"
+  },
+  {
+   "id": "sign_nipe",
+   "sw": "Nipe",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nipe.webp",
+   "source": "Book 1, p. 24"
+  },
+  {
+   "id": "sign_maziwa",
+   "sw": "Maziwa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_maziwa.webp",
+   "source": "Book 1, p. 26"
+  },
+  {
+   "id": "sign_nunua",
+   "sw": "Nunua",
+   "en": [
+    "Buy"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nunua.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_kilo",
+   "sw": "Kilo",
+   "en": [
+    "Kilo"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kilo.webp",
+   "source": "Book 1, p. 25"
+  },
+  {
+   "id": "sign_kikombe",
+   "sw": "Kikombe",
+   "en": [
+    "Cup"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kikombe.webp",
+   "source": "Book 1, p. 25"
+  },
+  {
+   "id": "sign_nusu",
+   "sw": "Nusu",
+   "en": [
+    "Half"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nusu.webp",
+   "source": "Book 1, p. 25"
+  },
+  {
+   "id": "sign_nzima",
+   "sw": "Nzima",
+   "en": [
+    "Full"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nzima.webp",
+   "source": "Book 1, p. 25"
+  },
+  {
+   "id": "sign_ngapi",
+   "sw": "Ngapi",
+   "en": [
+    "How much"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ngapi.webp",
+   "source": "Book 1, p. 25"
+  },
+  {
+   "id": "sign_shilingi",
+   "sw": "Shilingi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_shilingi.webp",
+   "source": "Book 1, p. 26"
+  },
+  {
+   "id": "sign_chenji",
+   "sw": "Chenji",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chenji.webp",
+   "source": "Book 1, p. 31"
+  },
+  {
+   "id": "sign_angalia",
+   "sw": "Angalia",
+   "en": [
+    "Look"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_angalia.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_sawa",
+   "sw": "Sawa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sawa.webp",
+   "source": "Book 1, p. 27"
+  },
+  {
+   "id": "sign_ngano",
+   "sw": "Ngano",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_ngano.webp",
+   "source": "Book 1, p. 27"
+  },
+  {
+   "id": "sign_hesabu",
+   "sw": "Hesabu",
+   "en": [
+    "Count"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_hesabu.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_rudisha",
+   "sw": "Rudisha",
+   "en": [
+    "Return"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rudisha.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_kimbia",
+   "sw": "Kimbia",
+   "en": [
+    "Run"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kimbia.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_onesha",
+   "sw": "Onesha",
+   "en": [
+    "Show"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_onesha.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_ambia",
+   "sw": "Ambia",
+   "en": [
+    "Tell"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ambia.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_niambie",
+   "sw": "Niambie",
+   "en": [
+    "Tell Me"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_niambie.webp",
+   "source": "Book 1, p. 28"
+  },
+  {
+   "id": "sign_kula",
+   "sw": "Kula",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kula.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_lala",
+   "sw": "Lala",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_lala.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_fagia",
+   "sw": "Fagia",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_fagia.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_tandika",
+   "sw": "Tandika",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_tandika.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_fua",
+   "sw": "Fua",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_fua.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_anika",
+   "sw": "Anika",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_anika.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_anua",
+   "sw": "Anua",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_anua.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_pika",
+   "sw": "Pika",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_pika.webp",
+   "source": "Book 2, p. 19"
+  },
+  {
+   "id": "sign_lima",
+   "sw": "Lima",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_lima.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_sijali",
+   "sw": "Sijali",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sijali.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_palilia",
+   "sw": "Palilia",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_palilia.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_piga_mswaki",
+   "sw": "Piga mswaki",
+   "en": [
+    "Brush teeth"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_piga_mswaki.webp",
+   "source": "Book 1, p. 53"
+  },
+  {
+   "id": "sign_nawa_mikono",
+   "sw": "Nawa mikono",
+   "en": [
+    "Wash hands"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nawa_mikono.webp",
+   "source": "Book 1, p. 57"
+  },
+  {
+   "id": "sign_amka",
+   "sw": "Amka",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_amka.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_kaa",
+   "sw": "Kaa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kaa.webp",
+   "source": "Book 1, p. 29"
+  },
+  {
+   "id": "sign_simama",
+   "sw": "Simama",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_simama.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_njoo",
+   "sw": "Njoo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_njoo.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_choma",
+   "sw": "Choma",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_choma.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_shona",
+   "sw": "Shona",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_shona.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_kata",
+   "sw": "Kata",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kata.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_futa",
+   "sw": "Futa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_futa.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_chamba",
+   "sw": "Chamba",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chamba.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_chemsha",
+   "sw": "Chemsha",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chemsha.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_cheza",
+   "sw": "Cheza",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_cheza.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_imba",
+   "sw": "Imba",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_imba.webp",
+   "source": "Book 1, p. 30"
+  },
+  {
+   "id": "sign_sokoni",
+   "sw": "Sokoni",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sokoni.webp",
+   "source": "Book 1, p. 31"
+  },
+  {
+   "id": "sign_lete",
+   "sw": "Lete",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_lete.webp",
+   "source": "Book 1, p. 31"
+  },
+  {
+   "id": "sign_nyama",
+   "sw": "Nyama",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nyama.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_sufuria",
+   "sw": "Sufuria",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sufuria.webp",
+   "source": "Book 1, p. 32"
+  },
+  {
+   "id": "sign_sahani",
+   "sw": "Sahani",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sahani.webp",
+   "source": "Book 1, p. 32"
+  },
+  {
+   "id": "sign_bakuli",
+   "sw": "Bakuli",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_bakuli.webp",
+   "source": "Book 1, p. 32"
+  },
+  {
+   "id": "sign_bilauri",
+   "sw": "Bilauri",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_bilauri.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_jagi",
+   "sw": "Jagi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_jagi.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_ndoo",
+   "sw": "Ndoo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_ndoo.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_beseni",
+   "sw": "Beseni",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_beseni.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_chekecheo",
+   "sw": "Chekecheo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chekecheo.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_kisu",
+   "sw": "Kisu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kisu.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_maji",
+   "sw": "Maji",
+   "en": [
+    "Water"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_maji.webp",
+   "source": "Book 1, p. 52"
+  },
+  {
+   "id": "sign_jembe",
+   "sw": "Jembe",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_jembe.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_rato",
+   "sw": "Rato",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_rato.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_panga",
+   "sw": "Panga",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_panga.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_shoka",
+   "sw": "Shoka",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_shoka.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_pini",
+   "sw": "Pini",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_pini.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_godoro",
+   "sw": "Godoro",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_godoro.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_shuka",
+   "sw": "Shuka",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_shuka.webp",
+   "source": "Book 1, p. 33"
+  },
+  {
+   "id": "sign_blanketi",
+   "sw": "Blanketi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_blanketi.webp",
+   "source": "Book 1, p. 34"
+  },
+  {
+   "id": "sign_kanga",
+   "sw": "Kanga",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kanga.webp",
+   "source": "Book 1, p. 34"
+  },
+  {
+   "id": "sign_kiti",
+   "sw": "Kiti",
+   "en": [
+    "Chair"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kiti.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_chanuo",
+   "sw": "Chanuo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chanuo.webp",
+   "source": "Book 1, p. 34"
+  },
+  {
+   "id": "sign_saa",
+   "sw": "Saa",
+   "en": [
+    "Time",
+    "Hour"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_saa.webp",
+   "source": "Book 2, p. 39"
+  },
+  {
+   "id": "sign_choo",
+   "sw": "Choo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_choo.webp",
+   "source": "Book 1, p. 34"
+  },
+  {
+   "id": "sign_chujio",
+   "sw": "Chujio",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chujio.webp",
+   "source": "Book 1, p. 34"
+  },
+  {
+   "id": "sign_ugali",
+   "sw": "Ugali",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_ugali.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_supu",
+   "sw": "Supu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_supu.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_kuku",
+   "sw": "Kuku",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kuku.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_samaki",
+   "sw": "Samaki",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_samaki.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_maharagwe",
+   "sw": "Maharagwe",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_maharagwe.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_chapati",
+   "sw": "Chapati",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chapati.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_andazi",
+   "sw": "Andazi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_andazi.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_sambusa",
+   "sw": "Sambusa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sambusa.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_bagia",
+   "sw": "Bagia",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_bagia.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_kande",
+   "sw": "Kande",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kande.webp",
+   "source": "Book 1, p. 35"
+  },
+  {
+   "id": "sign_safi",
+   "sw": "Safi",
+   "en": [
+    "Clean"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_safi.webp",
+   "source": "Book 2, p. 26"
+  },
+  {
+   "id": "sign_pale",
+   "sw": "Pale",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_pale.webp",
+   "source": "Book 1, p. 36"
+  },
+  {
+   "id": "sign_nyumba",
+   "sw": "Nyumba",
+   "en": [
+    "House"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nyumba.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_karibu",
+   "sw": "Karibu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_karibu.webp",
+   "source": "Book 1, p. 37"
+  },
+  {
+   "id": "sign_ngombe",
+   "sw": "Ng’ombe",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_ngombe.webp",
+   "source": "Book 1, p. 37"
+  },
+  {
+   "id": "sign_kubwa",
+   "sw": "Kubwa",
+   "en": [
+    "Big"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kubwa.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_vuka",
+   "sw": "Vuka",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_vuka.webp",
+   "source": "Book 1, p. 37"
+  },
+  {
+   "id": "sign_hawezi",
+   "sw": "Hawezi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_hawezi.webp",
+   "source": "Book 1, p. 37"
+  },
+  {
+   "id": "sign_mto",
+   "sw": "Mto",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mto.webp",
+   "source": "Book 1, p. 39"
+  },
+  {
+   "id": "sign_hamna_hospitali_pale",
+   "sw": "Hamna hospitali pale",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_hamna_hospitali_pale.webp",
+   "source": "Book 1, p. 39"
+  },
+  {
+   "id": "sign_hospitali",
+   "sw": "Hospitali",
+   "en": [
+    "Hospital"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_hospitali.webp",
+   "source": "Book 1, p. 52"
+  },
+  {
+   "id": "sign_hamna",
+   "sw": "Hamna",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_hamna.webp",
+   "source": "Book 1, p. 39"
+  },
+  {
+   "id": "sign_shule",
+   "sw": "Shule",
+   "en": [
+    "School"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_shule.webp",
+   "source": "Book 2, p. 6"
+  },
+  {
+   "id": "sign_dar_es_salaam",
+   "sw": "Dar es salaam",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_dar_es_salaam.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_mwenge",
+   "sw": "Mwenge",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mwenge.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_arusha",
+   "sw": "Arusha",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_arusha.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_kinondoni",
+   "sw": "Kinondoni",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kinondoni.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_moshi",
+   "sw": "Moshi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_moshi.webp",
+   "source": "Book 2, p. 23"
+  },
+  {
+   "id": "sign_magomeni",
+   "sw": "Magomeni",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_magomeni.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_morogoro",
+   "sw": "Morogoro",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_morogoro.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_tanga",
+   "sw": "Tanga",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_tanga.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_kilimanjaro",
+   "sw": "Kilimanjaro",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kilimanjaro.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_zanzibar",
+   "sw": "Zanzibar",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_zanzibar.webp",
+   "source": "Book 1, p. 40"
+  },
+  {
+   "id": "sign_jiji",
+   "sw": "Jiji",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_jiji.webp",
+   "source": "Book 2, p. 34"
+  },
+  {
+   "id": "sign_dodoma",
+   "sw": "Dodoma",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_dodoma.webp",
+   "source": "Book 1, p. 41"
+  },
+  {
+   "id": "sign_zabibu",
+   "sw": "Zabibu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_zabibu.webp",
+   "source": "Book 1, p. 41"
+  },
+  {
+   "id": "sign_mbali",
+   "sw": "Mbali",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mbali.webp",
+   "source": "Book 1, p. 41"
+  },
+  {
+   "id": "sign_haki",
+   "sw": "Haki",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_haki.webp",
+   "source": "Book 1, p. 46"
+  },
+  {
+   "id": "sign_mifano",
+   "sw": "Mifano",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mifano.webp",
+   "source": "Book 1, p. 46"
+  },
+  {
+   "id": "sign_mbaya",
+   "sw": "Mbaya",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mbaya.webp",
+   "source": "Book 1, p. 46"
+  },
+  {
+   "id": "sign_mguso_mbaya",
+   "sw": "Mguso mbaya",
+   "en": [
+    "Bad touch"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mguso_mbaya.webp",
+   "source": "Book 2, p. 33"
+  },
+  {
+   "id": "sign_hatarishi",
+   "sw": "Hatarishi",
+   "en": [
+    "Danger"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_hatarishi.webp",
+   "source": "Book 1, p. 47"
+  },
+  {
+   "id": "sign_danganya",
+   "sw": "Danganya",
+   "en": [
+    "Cheat"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_danganya.webp",
+   "source": "Book 1, p. 47"
+  },
+  {
+   "id": "sign_soma",
+   "sw": "Soma",
+   "en": [
+    "Read",
+    "Learn"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_soma.webp",
+   "source": "Book 1, p. 47"
+  },
+  {
+   "id": "sign_somo",
+   "sw": "Somo",
+   "en": [
+    "Lesson"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_somo.webp",
+   "source": "Book 1, p. 47"
+  },
+  {
+   "id": "sign_kwenda",
+   "sw": "Kwenda",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kwenda.webp",
+   "source": "Book 1, p. 48"
+  },
+  {
+   "id": "sign_kila",
+   "sw": "Kila",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kila.webp",
+   "source": "Book 1, p. 48"
+  },
+  {
+   "id": "sign_sika",
+   "sw": "Sika",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sika.webp",
+   "source": "Book 1, p. 48"
+  },
+  {
+   "id": "sign_vizuri",
+   "sw": "Vizuri",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_vizuri.webp",
+   "source": "Book 1, p. 48"
+  },
+  {
+   "id": "sign_tembea",
+   "sw": "Tembea",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_tembea.webp",
+   "source": "Book 1, p. 48"
+  },
+  {
+   "id": "sign_nzuri",
+   "sw": "Nzuri",
+   "en": [
+    "Good"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nzuri.webp",
+   "source": "Book 1, p. 52"
+  },
+  {
+   "id": "sign_chagua",
+   "sw": "Chagua",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chagua.webp",
+   "source": "Book 1, p. 48"
+  },
+  {
+   "id": "sign_chagua_marafiki_wazuri",
+   "sw": "Chagua marafiki wazuri",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chagua_marafiki_wazuri.webp",
+   "source": "Book 1, p. 48"
+  },
+  {
+   "id": "sign_tatizo",
+   "sw": "Tatizo",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_tatizo.webp",
+   "source": "Book 1, p. 49"
+  },
+  {
+   "id": "sign_lolote",
+   "sw": "Lolote",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_lolote.webp",
+   "source": "Book 1, p. 49"
+  },
+  {
+   "id": "sign_amini",
+   "sw": "Amini",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_amini.webp",
+   "source": "Book 1, p. 49"
+  },
+  {
+   "id": "sign_kichwa",
+   "sw": "Kichwa",
+   "en": [
+    "Head"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kichwa.webp",
+   "source": "Book 1, p. 50"
+  },
+  {
+   "id": "sign_kiwiko",
+   "sw": "Kiwiko",
+   "en": [
+    "Elbow"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kiwiko.webp",
+   "source": "Book 1, p. 50"
+  },
+  {
+   "id": "sign_goti",
+   "sw": "Goti",
+   "en": [
+    "Knee"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_goti.webp",
+   "source": "Book 1, p. 50"
+  },
+  {
+   "id": "sign_vidole_vya_mguu",
+   "sw": "Vidole vya mguu",
+   "en": [
+    "Toes"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_vidole_vya_mguu.webp",
+   "source": "Book 1, p. 50"
+  },
+  {
+   "id": "sign_jicho",
+   "sw": "Jicho",
+   "en": [
+    "Eye"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jicho.webp",
+   "source": "Book 1, p. 51"
+  },
+  {
+   "id": "sign_pua",
+   "sw": "Pua",
+   "en": [
+    "Nose"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_pua.webp",
+   "source": "Book 1, p. 51"
+  },
+  {
+   "id": "sign_meno",
+   "sw": "Meno",
+   "en": [
+    "Teeth"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_meno.webp",
+   "source": "Book 1, p. 51"
+  },
+  {
+   "id": "sign_shingo",
+   "sw": "Shingo",
+   "en": [
+    "Neck"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_shingo.webp",
+   "source": "Book 1, p. 51"
+  },
+  {
+   "id": "sign_mkono",
+   "sw": "Mkono",
+   "en": [
+    "Hand"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mkono.webp",
+   "source": "Book 1, p. 51"
+  },
+  {
+   "id": "sign_mguu",
+   "sw": "Mguu",
+   "en": [
+    "Leg"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mguu.webp",
+   "source": "Book 1, p. 51"
+  },
+  {
+   "id": "sign_tumbo",
+   "sw": "Tumbo",
+   "en": [
+    "Stomach"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_tumbo.webp",
+   "source": "Book 1, p. 51"
+  },
+  {
+   "id": "sign_osha_mikono",
+   "sw": "Osha mikono",
+   "en": [
+    "Wash Hands"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_osha_mikono.webp",
+   "source": "Book 1, p. 52"
+  },
+  {
+   "id": "sign_malaria",
+   "sw": "Malaria",
+   "en": [
+    "Malaria"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_malaria.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_osha_vyombo",
+   "sw": "Osha vyombo",
+   "en": [
+    "Wash utensils"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_osha_vyombo.webp",
+   "source": "Book 1, p. 57"
+  },
+  {
+   "id": "sign_osha_matunda",
+   "sw": "Osha matunda",
+   "en": [
+    "Wash fruits"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_osha_matunda.webp",
+   "source": "Book 1, p. 53"
+  },
+  {
+   "id": "sign_jisikia",
+   "sw": "Jisikia",
+   "en": [
+    "Unajisikiaje?"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jisikia.webp",
+   "source": "Book 1, p. 61"
+  },
+  {
+   "id": "sign_afya",
+   "sw": "Afya",
+   "en": [
+    "Health"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_afya.webp",
+   "source": "Book 1, p. 52"
+  },
+  {
+   "id": "sign_nawa_uso",
+   "sw": "Nawa uso",
+   "en": [
+    "Wash face"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nawa_uso.webp",
+   "source": "Book 1, p. 53"
+  },
+  {
+   "id": "sign_fua_nguo",
+   "sw": "Fua nguo",
+   "en": [
+    "Wash clothes"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_fua_nguo.webp",
+   "source": "Book 1, p. 53"
+  },
+  {
+   "id": "sign_kudeki",
+   "sw": "Kudeki",
+   "en": [
+    "Mop"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kudeki.webp",
+   "source": "Book 1, p. 53"
+  },
+  {
+   "id": "sign_kata_kucha",
+   "sw": "Kata kucha",
+   "en": [
+    "Cut nails"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kata_kucha.webp",
+   "source": "Book 1, p. 53"
+  },
+  {
+   "id": "sign_matubwitubwi",
+   "sw": "Matubwitubwi",
+   "en": [
+    "Mumps"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_matubwitubwi.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_kikohozi",
+   "sw": "Kikohozi",
+   "en": [
+    "Cough"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kikohozi.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_kuumwa_kichwa",
+   "sw": "Kuumwa kichwa",
+   "en": [
+    "Headache"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kuumwa_kichwa.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_kuumwa_tumbo",
+   "sw": "Kuumwa tumbo",
+   "en": [
+    "Stomach ache"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kuumwa_tumbo.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_kuumwa_jino",
+   "sw": "Kuumwa jino",
+   "en": [
+    "Tooth ache"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kuumwa_jino.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_kutapika",
+   "sw": "Kutapika",
+   "en": [
+    "Vomiting"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kutapika.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_kuharisha",
+   "sw": "Kuharisha",
+   "en": [
+    "Diarrhoea"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kuharisha.webp",
+   "source": "Book 1, p. 55"
+  },
+  {
+   "id": "sign_furahi",
+   "sw": "Furahi",
+   "en": [
+    "Happy"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_furahi.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_huzuni",
+   "sw": "Huzuni",
+   "en": [
+    "Sad"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_huzuni.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_mshangao",
+   "sw": "Mshangao",
+   "en": [
+    "Surprised"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mshangao.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_kasirika",
+   "sw": "Kasirika",
+   "en": [
+    "Angry"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kasirika.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_wasiwasi",
+   "sw": "Wasiwasi",
+   "en": [
+    "Worried"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_wasiwasi.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_kera",
+   "sw": "Kera",
+   "en": [
+    "Irritate"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kera.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_hamasika",
+   "sw": "Hamasika",
+   "en": [
+    "Excited"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_hamasika.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_choka",
+   "sw": "Choka",
+   "en": [
+    "Tired"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_choka.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_makini",
+   "sw": "Makini",
+   "en": [
+    "Attentive"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_makini.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_huduma",
+   "sw": "Huduma",
+   "en": [
+    "Service"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_huduma.webp",
+   "source": "Book 1, p. 59"
+  },
+  {
+   "id": "sign_kwanini",
+   "sw": "Kwanini",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kwanini.webp",
+   "source": "Book 1, p. 61"
+  },
+  {
+   "id": "sign_aje",
+   "sw": "Aje",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_aje.webp",
+   "source": "Book 1, p. 61"
+  },
+  {
+   "id": "sign_nimechoka",
+   "sw": "Nimechoka",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nimechoka.webp",
+   "source": "Book 1, p. 61"
+  },
+  {
+   "id": "sign_kazi",
+   "sw": "Kazi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kazi.webp",
+   "source": "Book 1, p. 61"
+  },
+  {
+   "id": "sign_mtihani",
+   "sw": "Mtihani",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mtihani.webp",
+   "source": "Book 1, p. 62"
+  },
+  {
+   "id": "sign_faulu",
+   "sw": "Faulu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_faulu.webp",
+   "source": "Book 1, p. 62"
+  },
+  {
+   "id": "sign_mshtuko",
+   "sw": "Mshtuko",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mshtuko.webp",
+   "source": "Book 1, p. 63"
+  },
+  {
+   "id": "sign_cheka",
+   "sw": "Cheka",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_cheka.webp",
+   "source": "Book 1, p. 63"
+  },
+  {
+   "id": "sign_kosa",
+   "sw": "Kosa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kosa.webp",
+   "source": "Book 1, p. 63"
+  },
+  {
+   "id": "sign_taarifa",
+   "sw": "Taarifa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_taarifa.webp",
+   "source": "Book 1, p. 63"
+  },
+  {
+   "id": "sign_masomo",
+   "sw": "Masomo",
+   "en": [
+    "Studies"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_masomo.webp",
+   "source": "Book 2, p. 6"
+  },
+  {
+   "id": "sign_kiswahili",
+   "sw": "Kiswahili",
+   "en": [
+    "Swahili"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kiswahili.webp",
+   "source": "Book 2, p. 6"
+  },
+  {
+   "id": "sign_sayansi",
+   "sw": "Sayansi",
+   "en": [
+    "Science"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_sayansi.webp",
+   "source": "Book 2, p. 6"
+  },
+  {
+   "id": "sign_historia",
+   "sw": "Historia",
+   "en": [
+    "History"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_historia.webp",
+   "source": "Book 2, p. 6"
+  },
+  {
+   "id": "sign_dawati",
+   "sw": "Dawati",
+   "en": [
+    "Desk"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_dawati.webp",
+   "source": "Book 2, p. 6"
+  },
+  {
+   "id": "sign_meza",
+   "sw": "Meza",
+   "en": [
+    "Table"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_meza.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_chaki",
+   "sw": "Chaki",
+   "en": [
+    "Chalk"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_chaki.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_ubao",
+   "sw": "Ubao",
+   "en": [
+    "Blackboard"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ubao.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_rula",
+   "sw": "Rula",
+   "en": [
+    "Ruler"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rula.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_daftari",
+   "sw": "Daftari",
+   "en": [
+    "Exercise book"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_daftari.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_kalamu",
+   "sw": "Kalamu",
+   "en": [
+    "Pen"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kalamu.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_mwalimu",
+   "sw": "Mwalimu",
+   "en": [
+    "Teacher"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mwalimu.webp",
+   "source": "Book 2, p. 7"
+  },
+  {
+   "id": "sign_kiranja",
+   "sw": "Kiranja",
+   "en": [
+    "Prefect"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kiranja.webp",
+   "source": "Book 2, p. 8"
+  },
+  {
+   "id": "sign_monita",
+   "sw": "Monita",
+   "en": [
+    "Monitor"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_monita.webp",
+   "source": "Book 2, p. 8"
+  },
+  {
+   "id": "sign_maktaba",
+   "sw": "Maktaba",
+   "en": [
+    "Library"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_maktaba.webp",
+   "source": "Book 2, p. 8"
+  },
+  {
+   "id": "sign_maua",
+   "sw": "Maua",
+   "en": [
+    "Flowers"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_maua.webp",
+   "source": "Book 2, p. 8"
+  },
+  {
+   "id": "sign_bustani",
+   "sw": "Bustani",
+   "en": [
+    "Garden"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_bustani.webp",
+   "source": "Book 2, p. 8"
+  },
+  {
+   "id": "sign_mpira",
+   "sw": "Mpira",
+   "en": [
+    "Ball"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mpira.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_refa",
+   "sw": "Refa",
+   "en": [
+    "Referee"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_refa.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_ngoma",
+   "sw": "Ngoma",
+   "en": [
+    "Drum"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ngoma.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_filimbi",
+   "sw": "Filimbi",
+   "en": [
+    "Whistle"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_filimbi.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_sarakasi",
+   "sw": "Sarakasi",
+   "en": [
+    "Acrobatics"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_sarakasi.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_mpira_wa_pete",
+   "sw": "Mpira wa pete",
+   "en": [
+    "Netball"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mpira_wa_pete.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_soksi",
+   "sw": "Soksi",
+   "en": [
+    "Socks"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_soksi.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_kurusha_tufe",
+   "sw": "Kurusha tufe",
+   "en": [
+    "Shot put"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kurusha_tufe.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_kurusha_mkuki",
+   "sw": "Kurusha mkuki",
+   "en": [
+    "Javelin"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kurusha_mkuki.webp",
+   "source": "Book 2, p. 9"
+  },
+  {
+   "id": "sign_msingi",
+   "sw": "Msingi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_msingi.webp",
+   "source": "Book 2, p. 10"
+  },
+  {
+   "id": "sign_wangu",
+   "sw": "Wangu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_wangu.webp",
+   "source": "Book 2, p. 10"
+  },
+  {
+   "id": "sign_maliza",
+   "sw": "Maliza",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_maliza.webp",
+   "source": "Book 2, p. 10"
+  },
+  {
+   "id": "sign_sare",
+   "sw": "Sare",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_sare.webp",
+   "source": "Book 2, p. 10"
+  },
+  {
+   "id": "sign_bluu",
+   "sw": "Bluu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_bluu.webp",
+   "source": "Book 2, p. 10"
+  },
+  {
+   "id": "sign_mei",
+   "sw": "Mei",
+   "en": [
+    "May"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mei.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_mpira_wa_miguu",
+   "sw": "Mpira wa Miguu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mpira_wa_miguu.webp",
+   "source": "Book 2, p. 10"
+  },
+  {
+   "id": "sign_nyesha",
+   "sw": "Nyesha",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nyesha.webp",
+   "source": "Book 2, p. 10"
+  },
+  {
+   "id": "sign_dini",
+   "sw": "Dini",
+   "en": [
+    "Religion"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_dini.webp",
+   "source": "Book 2, p. 12"
+  },
+  {
+   "id": "sign_wakristo",
+   "sw": "Wakristo",
+   "en": [
+    "Christians"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_wakristo.webp",
+   "source": "Book 2, p. 12"
+  },
+  {
+   "id": "sign_mchungaji",
+   "sw": "Mchungaji",
+   "en": [
+    "Pastor"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mchungaji.webp",
+   "source": "Book 2, p. 12"
+  },
+  {
+   "id": "sign_shehe",
+   "sw": "Shehe",
+   "en": [
+    "Sheikh"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_shehe.webp",
+   "source": "Book 2, p. 12"
+  },
+  {
+   "id": "sign_kaswida",
+   "sw": "Kaswida",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kaswida.webp",
+   "source": "Book 2, p. 12"
+  },
+  {
+   "id": "sign_imamu",
+   "sw": "Imamu",
+   "en": [
+    "Imam"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_imamu.webp",
+   "source": "Book 2, p. 13"
+  },
+  {
+   "id": "sign_askofu",
+   "sw": "Askofu",
+   "en": [
+    "Bishop"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_askofu.webp",
+   "source": "Book 2, p. 13"
+  },
+  {
+   "id": "sign_msikiti",
+   "sw": "Msikiti",
+   "en": [
+    "Mosque"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_msikiti.webp",
+   "source": "Book 2, p. 14"
+  },
+  {
+   "id": "sign_msalaba",
+   "sw": "Msalaba",
+   "en": [
+    "Cross"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_msalaba.webp",
+   "source": "Book 2, p. 14"
+  },
+  {
+   "id": "sign_yesu",
+   "sw": "Yesu",
+   "en": [
+    "Jesus"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_yesu.webp",
+   "source": "Book 2, p. 14"
+  },
+  {
+   "id": "sign_mtume",
+   "sw": "Mtume",
+   "en": [
+    "Prophet"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mtume.webp",
+   "source": "Book 2, p. 14"
+  },
+  {
+   "id": "sign_kanisa",
+   "sw": "Kanisa",
+   "en": [
+    "Church"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kanisa.webp",
+   "source": "Book 2, p. 14"
+  },
+  {
+   "id": "sign_salaam_aleykhum",
+   "sw": "Salaam aleykhum",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_salaam_aleykhum.webp",
+   "source": "Book 2, p. 14"
+  },
+  {
+   "id": "sign_aleykhum_salaam",
+   "sw": "Aleykhum salaam",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_aleykhum_salaam.webp",
+   "source": "Book 2, p. 14"
+  },
+  {
+   "id": "sign_yesu_alikufa_msalabani",
+   "sw": "Yesu alikufa msalabani",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_yesu_alikufa_msalabani.webp",
+   "source": "Book 2, p. 15"
+  },
+  {
+   "id": "sign_kufa",
+   "sw": "Kufa",
+   "en": [
+    "Die"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kufa.webp",
+   "source": "Book 2, p. 25"
+  },
+  {
+   "id": "sign_jumapili",
+   "sw": "Jumapili",
+   "en": [
+    "Sunday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jumapili.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "sign_familia",
+   "sw": "Familia",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_familia.webp",
+   "source": "Book 2, p. 15"
+  },
+  {
+   "id": "sign_nenda",
+   "sw": "Nenda",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_nenda.webp",
+   "source": "Book 2, p. 15"
+  },
+  {
+   "id": "sign_biblia",
+   "sw": "Biblia",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_biblia.webp",
+   "source": "Book 2, p. 15"
+  },
+  {
+   "id": "sign_kipupwe",
+   "sw": "Kipupwe",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kipupwe.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_mafuriko",
+   "sw": "Mafuriko",
+   "en": [
+    "Floods"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mafuriko.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_kiangazi",
+   "sw": "Kiangazi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_kiangazi.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_jua",
+   "sw": "Jua",
+   "en": [
+    "Sun"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jua.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_mawingu",
+   "sw": "Mawingu",
+   "en": [
+    "Clouds"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mawingu.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_mwezi",
+   "sw": "Mwezi",
+   "en": [
+    "Moon"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mwezi.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_nyota",
+   "sw": "Nyota",
+   "en": [
+    "Star"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nyota.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_upepo",
+   "sw": "Upepo",
+   "en": [
+    "Wind"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_upepo.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_kimbunga",
+   "sw": "Kimbunga",
+   "en": [
+    "Hurricane"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kimbunga.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_oksijeni",
+   "sw": "Oksijeni",
+   "en": [
+    "Oxygen"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_oksijeni.webp",
+   "source": "Book 2, p. 17"
+  },
+  {
+   "id": "sign_jana",
+   "sw": "Jana",
+   "en": [
+    "Yesterday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jana.webp",
+   "source": "Book 2, p. 39"
+  },
+  {
+   "id": "sign_chakula",
+   "sw": "Chakula",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chakula.webp",
+   "source": "Book 2, p. 19"
+  },
+  {
+   "id": "sign_mchana",
+   "sw": "Mchana",
+   "en": [
+    "Day"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mchana.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_chelewa",
+   "sw": "Chelewa",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_chelewa.webp",
+   "source": "Book 2, p. 19"
+  },
+  {
+   "id": "sign_mjini",
+   "sw": "Mjini",
+   "en": [
+    "City",
+    "Town"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mjini.webp",
+   "source": "Book 2, p. 20"
+  },
+  {
+   "id": "sign_lori",
+   "sw": "Lori",
+   "en": [
+    "Lorry"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_lori.webp",
+   "source": "Book 2, p. 20"
+  },
+  {
+   "id": "sign_ofisi",
+   "sw": "Ofisi",
+   "en": [
+    "Office"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ofisi.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_meli",
+   "sw": "Meli",
+   "en": [
+    "Ship"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_meli.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_mtumbwi",
+   "sw": "Mtumbwi",
+   "en": [
+    "Boat"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mtumbwi.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_barabara",
+   "sw": "Barabara",
+   "en": [
+    "Road"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_barabara.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_daraja",
+   "sw": "Daraja",
+   "en": [
+    "Bridge"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_daraja.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_bajaji",
+   "sw": "Bajaji",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_bajaji.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_machinga",
+   "sw": "Machinga",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_machinga.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_mkokoteni",
+   "sw": "Mkokoteni",
+   "en": [
+    "Cart"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mkokoteni.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_pikipiki",
+   "sw": "Pikipiki",
+   "en": [
+    "Motorcycle"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_pikipiki.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_ndege",
+   "sw": "Ndege",
+   "en": [
+    "Aeroplane"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ndege.webp",
+   "source": "Book 2, p. 21"
+  },
+  {
+   "id": "sign_afisa",
+   "sw": "Afisa",
+   "en": [
+    "Officer"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_afisa.webp",
+   "source": "Book 2, p. 22"
+  },
+  {
+   "id": "sign_dereva",
+   "sw": "Dereva",
+   "en": [
+    "Driver"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_dereva.webp",
+   "source": "Book 2, p. 22"
+  },
+  {
+   "id": "sign_mlinzi",
+   "sw": "Mlinzi",
+   "en": [
+    "Watchman"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mlinzi.webp",
+   "source": "Book 2, p. 22"
+  },
+  {
+   "id": "sign_mhasibu",
+   "sw": "Mhasibu",
+   "en": [
+    "accountant"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mhasibu.webp",
+   "source": "Book 2, p. 22"
+  },
+  {
+   "id": "sign_faili",
+   "sw": "Faili",
+   "en": [
+    "File"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_faili.webp",
+   "source": "Book 2, p. 22"
+  },
+  {
+   "id": "sign_printa",
+   "sw": "Printa",
+   "en": [
+    "Printer"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_printa.webp",
+   "source": "Book 2, p. 22"
+  },
+  {
+   "id": "sign_karatasi",
+   "sw": "Karatasi",
+   "en": [
+    "Paper"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_karatasi.webp",
+   "source": "Book 2, p. 22"
+  },
+  {
+   "id": "sign_wiki",
+   "sw": "Wiki",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_wiki.webp",
+   "source": "Book 2, p. 23"
+  },
+  {
+   "id": "sign_dawa",
+   "sw": "Dawa",
+   "en": [
+    "Medicine"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_dawa.webp",
+   "source": "Book 2, p. 25"
+  },
+  {
+   "id": "sign_chanjo",
+   "sw": "Chanjo",
+   "en": [
+    "Immunization"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_chanjo.webp",
+   "source": "Book 2, p. 25"
+  },
+  {
+   "id": "sign_ndevu",
+   "sw": "Ndevu",
+   "en": [
+    "Beard"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ndevu.webp",
+   "source": "Book 2, p. 26"
+  },
+  {
+   "id": "sign_siri",
+   "sw": "Siri",
+   "en": [
+    "Secret"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_siri.webp",
+   "source": "Book 2, p. 26"
+  },
+  {
+   "id": "sign_nguvu",
+   "sw": "Nguvu",
+   "en": [
+    "Strength"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nguvu.webp",
+   "source": "Book 2, p. 26"
+  },
+  {
+   "id": "sign_chunusi",
+   "sw": "Chunusi",
+   "en": [
+    "Pimples"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_chunusi.webp",
+   "source": "Book 2, p. 26"
+  },
+  {
+   "id": "sign_mapenzi",
+   "sw": "Mapenzi",
+   "en": [
+    "Fiancée"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mapenzi.webp",
+   "source": "Book 2, p. 27"
+  },
+  {
+   "id": "sign_fahamisha",
+   "sw": "Fahamisha",
+   "en": [
+    "Inform"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_fahamisha.webp",
+   "source": "Book 2, p. 27"
+  },
+  {
+   "id": "sign_kifua",
+   "sw": "Kifua",
+   "en": [
+    "Chest"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kifua.webp",
+   "source": "Book 2, p. 27"
+  },
+  {
+   "id": "sign_kubalehe",
+   "sw": "Kubalehe",
+   "en": [
+    "Puberty"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kubalehe.webp",
+   "source": "Book 2, p. 27"
+  },
+  {
+   "id": "sign_nyonga",
+   "sw": "Nyonga",
+   "en": [
+    "Hip"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nyonga.webp",
+   "source": "Book 2, p. 27"
+  },
+  {
+   "id": "sign_mavuzi",
+   "sw": "Mavuzi",
+   "en": [
+    "Pubic Hair"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mavuzi.webp",
+   "source": "Book 2, p. 27"
+  },
+  {
+   "id": "sign_kifungu",
+   "sw": "Kifungu",
+   "en": [
+    "Section"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kifungu.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_mswada",
+   "sw": "Mswada",
+   "en": [
+    "Bill"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mswada.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_mbunge",
+   "sw": "Mbunge",
+   "en": [
+    "Member of parliament"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mbunge.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_bajeti",
+   "sw": "Bajeti",
+   "en": [
+    "Budget"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_bajeti.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_uchumi",
+   "sw": "Uchumi",
+   "en": [
+    "Economy"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_uchumi.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_unga_mkono",
+   "sw": "Unga mkono",
+   "en": [
+    "Support"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_unga_mkono.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_pitisha",
+   "sw": "Pitisha",
+   "en": [
+    "Pass",
+    "approve"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_pitisha.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_mamlaka",
+   "sw": "Mamlaka",
+   "en": [
+    "Authority"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mamlaka.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_spika",
+   "sw": "Spika",
+   "en": [
+    "Speaker"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_spika.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_waziri",
+   "sw": "Waziri",
+   "en": [
+    "Minister"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_waziri.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_rais",
+   "sw": "Rais",
+   "en": [
+    "President"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rais.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_wizara",
+   "sw": "Wizara",
+   "en": [
+    "Ministry"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_wizara.webp",
+   "source": "Book 2, p. 29"
+  },
+  {
+   "id": "sign_upinzani",
+   "sw": "Upinzani",
+   "en": [
+    "Opposition"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_upinzani.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_katibu",
+   "sw": "Katibu",
+   "en": [
+    "Secretary"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_katibu.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_chama",
+   "sw": "Chama",
+   "en": [
+    "Party"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_chama.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_mwenyekiti",
+   "sw": "Mwenyekiti",
+   "en": [
+    "Chairperson"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mwenyekiti.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_kamati",
+   "sw": "Kamati",
+   "en": [
+    "Committee"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kamati.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_serikali",
+   "sw": "Serikali",
+   "en": [
+    "Government"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_serikali.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_mtaa",
+   "sw": "Mtaa",
+   "en": [
+    "Street"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mtaa.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_mkoa",
+   "sw": "Mkoa",
+   "en": [
+    "Region"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mkoa.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_hakimu",
+   "sw": "Hakimu",
+   "en": [
+    "Magistrate"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_hakimu.webp",
+   "source": "Book 2, p. 30"
+  },
+  {
+   "id": "sign_rushwa",
+   "sw": "Rushwa",
+   "en": [
+    "Bribe"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rushwa.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_faini",
+   "sw": "Faini",
+   "en": [
+    "Fine"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_faini.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_askari",
+   "sw": "Askari",
+   "en": [
+    "Police"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_askari.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_mahakama",
+   "sw": "Mahakama",
+   "en": [
+    "Court"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mahakama.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_jambazi",
+   "sw": "Jambazi",
+   "en": [
+    "Thug"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jambazi.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_jela",
+   "sw": "Jela",
+   "en": [
+    "Prison"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jela.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_tapeli",
+   "sw": "Tapeli",
+   "en": [
+    "Con man"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_tapeli.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_mahabusu",
+   "sw": "Mahabusu",
+   "en": [
+    "Prisoner"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mahabusu.webp",
+   "source": "Book 2, p. 31"
+  },
+  {
+   "id": "sign_kucheza",
+   "sw": "Kucheza",
+   "en": [
+    "Play"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kucheza.webp",
+   "source": "Book 2, p. 32"
+  },
+  {
+   "id": "sign_kusikilizwa",
+   "sw": "Kusikilizwa",
+   "en": [
+    "Listened to"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kusikilizwa.webp",
+   "source": "Book 2, p. 32"
+  },
+  {
+   "id": "sign_maamuzi",
+   "sw": "Maamuzi",
+   "en": [
+    "Decision"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_maamuzi.webp",
+   "source": "Book 2, p. 33"
+  },
+  {
+   "id": "sign_uhuru",
+   "sw": "Uhuru",
+   "en": [
+    "Freedom"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_uhuru.webp",
+   "source": "Book 2, p. 33"
+  },
+  {
+   "id": "sign_adabu",
+   "sw": "Adabu",
+   "en": [
+    "Discipline"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_adabu.webp",
+   "source": "Book 2, p. 33"
+  },
+  {
+   "id": "sign_heshima",
+   "sw": "Heshima",
+   "en": [
+    "Respect"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_heshima.webp",
+   "source": "Book 2, p. 33"
+  },
+  {
+   "id": "sign_rika",
+   "sw": "Rika",
+   "en": [
+    "Age"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rika.webp",
+   "source": "Book 2, p. 33"
+  },
+  {
+   "id": "sign_bosi",
+   "sw": "Bosi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_bosi.webp",
+   "source": "Book 2, p. 34"
+  },
+  {
+   "id": "sign_sasa_hivi",
+   "sw": "Sasa hivi",
+   "en": [
+    "Right now"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_sasa_hivi.webp",
+   "source": "Book 2, p. 39"
+  },
+  {
+   "id": "sign_basi",
+   "sw": "Basi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_basi.webp",
+   "source": "Book 2, p. 34"
+  },
+  {
+   "id": "sign_mengi",
+   "sw": "Mengi",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_mengi.webp",
+   "source": "Book 2, p. 34"
+  },
+  {
+   "id": "sign_elimu",
+   "sw": "Elimu",
+   "en": [],
+   "kind": "word",
+   "file": "assets/signs/sign_elimu.webp",
+   "source": "Book 2, p. 34"
+  },
+  {
+   "id": "sign_fupi",
+   "sw": "Fupi",
+   "en": [
+    "Short"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_fupi.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_nene",
+   "sw": "Nene",
+   "en": [
+    "Fat"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nene.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_rangi",
+   "sw": "Rangi",
+   "en": [
+    "Colour"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rangi.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_mrembo",
+   "sw": "Mrembo",
+   "en": [
+    "Cute Girl"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mrembo.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_ngara",
+   "sw": "Ng’ara",
+   "en": [
+    "Shine"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ngara.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_chafu",
+   "sw": "Chafu",
+   "en": [
+    "Dirty"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_chafu.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_nzito",
+   "sw": "Nzito",
+   "en": [
+    "Heavy"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nzito.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_nyepesi",
+   "sw": "Nyepesi",
+   "en": [
+    "Light"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_nyepesi.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_rahisi",
+   "sw": "Rahisi",
+   "en": [
+    "Easy"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_rahisi.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_tamu",
+   "sw": "Tamu",
+   "en": [
+    "Sweet"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_tamu.webp",
+   "source": "Book 2, p. 37"
+  },
+  {
+   "id": "sign_alasiri",
+   "sw": "Alasiri",
+   "en": [
+    "Afternoon"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_alasiri.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_usiku_wa_manane",
+   "sw": "Usiku wa manane",
+   "en": [
+    "Midnight"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_usiku_wa_manane.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_kesho",
+   "sw": "Kesho",
+   "en": [
+    "Tommorow"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_kesho.webp",
+   "source": "Book 2, p. 39"
+  },
+  {
+   "id": "sign_leo",
+   "sw": "Leo",
+   "en": [
+    "Today"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_leo.webp",
+   "source": "Book 2, p. 39"
+  },
+  {
+   "id": "sign_machweo",
+   "sw": "Machweo",
+   "en": [
+    "Sun rise"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_machweo.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_mawio",
+   "sw": "Mawio",
+   "en": [
+    "Sun set"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_mawio.webp",
+   "source": "Book 2, p. 38"
+  },
+  {
+   "id": "sign_manane",
+   "sw": "Manane",
+   "en": [
+    "Midnight"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_manane.webp",
+   "source": "Book 2, p. 39"
+  },
+  {
+   "id": "sign_zamani",
+   "sw": "Zamani",
+   "en": [
+    "Ago"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_zamani.webp",
+   "source": "Book 2, p. 39"
+  },
+  {
+   "id": "sign_januari",
+   "sw": "Januari",
+   "en": [
+    "January"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_januari.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_februari",
+   "sw": "Februari",
+   "en": [
+    "Febuary"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_februari.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_machi",
+   "sw": "Machi",
+   "en": [
+    "March"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_machi.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_aprili",
+   "sw": "Aprili",
+   "en": [
+    "April"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_aprili.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_juni",
+   "sw": "Juni",
+   "en": [
+    "June"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_juni.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_julai",
+   "sw": "Julai",
+   "en": [
+    "July"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_julai.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_agosti",
+   "sw": "Agosti",
+   "en": [
+    "August"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_agosti.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_septemba",
+   "sw": "Septemba",
+   "en": [
+    "September"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_septemba.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_octoba",
+   "sw": "Octoba",
+   "en": [
+    "October"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_octoba.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_novemba",
+   "sw": "Novemba",
+   "en": [
+    "November"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_novemba.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_disemba",
+   "sw": "Disemba",
+   "en": [
+    "December"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_disemba.webp",
+   "source": "Book 2, p. 42"
+  },
+  {
+   "id": "sign_siku",
+   "sw": "Siku",
+   "en": [
+    "Day"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_siku.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "sign_jumatatu",
+   "sw": "Jumatatu",
+   "en": [
+    "Monday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jumatatu.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "sign_jumanne",
+   "sw": "Jumanne",
+   "en": [
+    "Tuesday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jumanne.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "sign_jumatano",
+   "sw": "Jumatano",
+   "en": [
+    "Wednesday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jumatano.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "sign_alhamisi",
+   "sw": "Alhamisi",
+   "en": [
+    "Thursday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_alhamisi.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "sign_ijumaa",
+   "sw": "Ijumaa",
+   "en": [
+    "Friday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_ijumaa.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "sign_jumamosi",
+   "sw": "Jumamosi",
+   "en": [
+    "Saturday"
+   ],
+   "kind": "word",
+   "file": "assets/signs/sign_jumamosi.webp",
+   "source": "Book 2, p. 43"
+  },
+  {
+   "id": "letter_a",
+   "sw": "A",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_a.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_b",
+   "sw": "B",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_b.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_c",
+   "sw": "C",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_c.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_d",
+   "sw": "D",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_d.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_e",
+   "sw": "E",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_e.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_f",
+   "sw": "F",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_f.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_g",
+   "sw": "G",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_g.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_h",
+   "sw": "H",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_h.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_i",
+   "sw": "I",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_i.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_j",
+   "sw": "J",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_j.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_k",
+   "sw": "K",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_k.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_l",
+   "sw": "L",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_l.webp",
+   "source": "Book 1, p. 18"
+  },
+  {
+   "id": "letter_m",
+   "sw": "M",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_m.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_n",
+   "sw": "N",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_n.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_o",
+   "sw": "O",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_o.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_p",
+   "sw": "P",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_p.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_q",
+   "sw": "Q",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_q.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_r",
+   "sw": "R",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_r.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_s",
+   "sw": "S",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_s.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_t",
+   "sw": "T",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_t.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_u",
+   "sw": "U",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_u.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_v",
+   "sw": "V",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_v.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_w",
+   "sw": "W",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_w.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_x",
+   "sw": "X",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_x.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_y",
+   "sw": "Y",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_y.webp",
+   "source": "Book 1, p. 19"
+  },
+  {
+   "id": "letter_z",
+   "sw": "Z",
+   "en": [],
+   "kind": "letter",
+   "file": "assets/signs/letter_z.webp",
+   "source": "Book 1, p. 19"
+  }
+ ]
+}

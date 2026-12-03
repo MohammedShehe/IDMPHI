@@ -1,0 +1,6424 @@
+{
+    "entries": [
+        {
+            "word": "a",
+            "synonyms": [
+                "a",
+                "letter a"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "b",
+            "synonyms": [
+                "b",
+                "letter b"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "c",
+            "synonyms": [
+                "c",
+                "letter c"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "d",
+            "synonyms": [
+                "d",
+                "letter d"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "e",
+            "synonyms": [
+                "e",
+                "letter e"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "f",
+            "synonyms": [
+                "f",
+                "letter f"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "g",
+            "synonyms": [
+                "g",
+                "letter g"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "h",
+            "synonyms": [
+                "h",
+                "letter h"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "i",
+            "synonyms": [
+                "i",
+                "letter i"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "j",
+            "synonyms": [
+                "j",
+                "letter j"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "k",
+            "synonyms": [
+                "k",
+                "letter k"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "l",
+            "synonyms": [
+                "l",
+                "letter l"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "l_shape",
+                "finger_states": [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "m",
+            "synonyms": [
+                "m",
+                "letter m"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "n",
+            "synonyms": [
+                "n",
+                "letter n"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "o",
+            "synonyms": [
+                "o",
+                "letter o"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_o",
+                "finger_states": [
+                    0.2,
+                    0.45,
+                    0.45,
+                    0.45,
+                    0.45
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "p",
+            "synonyms": [
+                "p",
+                "letter p"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "q",
+            "synonyms": [
+                "q",
+                "letter q"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "r",
+            "synonyms": [
+                "r",
+                "letter r"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "s",
+            "synonyms": [
+                "s",
+                "letter s"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "t",
+            "synonyms": [
+                "t",
+                "letter t"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "u",
+            "synonyms": [
+                "u",
+                "letter u"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "v",
+            "synonyms": [
+                "v",
+                "letter v"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "v_sign",
+                "finger_states": [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "w",
+            "synonyms": [
+                "w",
+                "letter w"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "x",
+            "synonyms": [
+                "x",
+                "letter x"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "v_sign",
+                "finger_states": [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "y",
+            "synonyms": [
+                "y",
+                "letter y"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "y_shape",
+                "finger_states": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "z",
+            "synonyms": [
+                "z",
+                "letter z"
+            ],
+            "category": "Manual alphabet",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "0",
+            "synonyms": [
+                "0",
+                "sifuri",
+                "zero"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "1",
+            "synonyms": [
+                "1",
+                "moja",
+                "one"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "2",
+            "synonyms": [
+                "2",
+                "mbili",
+                "two"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "v_sign",
+                "finger_states": [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "3",
+            "synonyms": [
+                "3",
+                "tatu",
+                "three"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "4",
+            "synonyms": [
+                "4",
+                "nne",
+                "four"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "5",
+            "synonyms": [
+                "5",
+                "tano",
+                "five"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "6",
+            "synonyms": [
+                "6",
+                "sita",
+                "six"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "7",
+            "synonyms": [
+                "7",
+                "saba",
+                "seven"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "8",
+            "synonyms": [
+                "8",
+                "nane",
+                "eight"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "9",
+            "synonyms": [
+                "9",
+                "tisa",
+                "nine"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "10",
+            "synonyms": [
+                "10",
+                "kumi",
+                "ten"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "100",
+            "synonyms": [
+                "100",
+                "mia moja",
+                "one hundred"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "1000",
+            "synonyms": [
+                "1000",
+                "elfu moja",
+                "one thousand"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "1000000",
+            "synonyms": [
+                "1000000",
+                "milioni moja",
+                "one million"
+            ],
+            "category": "Numbers",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "habari",
+            "synonyms": [
+                "habari",
+                "hello",
+                "hi",
+                "mambo",
+                "hujambo"
+            ],
+            "category": "Greetings",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.25,
+                    -0.05,
+                    0
+                ],
+                "end_pos": [
+                    0.25,
+                    -0.05,
+                    0
+                ],
+                "movement_type": "wave",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "asubuhi",
+            "synonyms": [
+                "asubuhi",
+                "morning",
+                "good morning"
+            ],
+            "category": "Time",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.25,
+                    -0.05,
+                    0
+                ],
+                "end_pos": [
+                    0.25,
+                    -0.05,
+                    0
+                ],
+                "movement_type": "wave",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "mchana",
+            "synonyms": [
+                "mchana",
+                "afternoon",
+                "good afternoon"
+            ],
+            "category": "Time",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "jioni",
+            "synonyms": [
+                "jioni",
+                "evening",
+                "good evening"
+            ],
+            "category": "Time",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "usiku",
+            "synonyms": [
+                "usiku",
+                "night",
+                "good night"
+            ],
+            "category": "Time",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "shikamoo",
+            "synonyms": [
+                "shikamoo",
+                "greetings to elder"
+            ],
+            "category": "Greetings",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": true,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "marahaba",
+            "synonyms": [
+                "marahaba",
+                "response to shikamoo"
+            ],
+            "category": "Greetings",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": true,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "asante",
+            "synonyms": [
+                "asante",
+                "thank you",
+                "thanks",
+                "thank"
+            ],
+            "category": "Courtesy",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": true,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.4,
+                    0
+                ],
+                "movement_type": "forward",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "samahani",
+            "synonyms": [
+                "samahani",
+                "sorry",
+                "excuse me",
+                "apology"
+            ],
+            "category": "Courtesy",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.4,
+                    0
+                ],
+                "movement_type": "forward",
+                "repetitions": 1,
+                "facial_expression": "sad"
+            }
+        },
+        {
+            "word": "pole",
+            "synonyms": [
+                "pole",
+                "sorry",
+                "condolences"
+            ],
+            "category": "Courtesy",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.4,
+                    0
+                ],
+                "movement_type": "forward",
+                "repetitions": 1,
+                "facial_expression": "sad"
+            }
+        },
+        {
+            "word": "tafadhali",
+            "synonyms": [
+                "tafadhali",
+                "please"
+            ],
+            "category": "Courtesy",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ndiyo",
+            "synonyms": [
+                "ndiyo",
+                "yes",
+                "yeah",
+                "yep"
+            ],
+            "category": "Conversation",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "hapana",
+            "synonyms": [
+                "hapana",
+                "no",
+                "nope",
+                "not"
+            ],
+            "category": "Conversation",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_o",
+                "finger_states": [
+                    0.2,
+                    0.45,
+                    0.45,
+                    0.45,
+                    0.45
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mimi",
+            "synonyms": [
+                "mimi",
+                "I",
+                "me",
+                "myself"
+            ],
+            "category": "People",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "wewe",
+            "synonyms": [
+                "wewe",
+                "you",
+                "your"
+            ],
+            "category": "People",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mama",
+            "synonyms": [
+                "mama",
+                "mother",
+                "mom",
+                "mum"
+            ],
+            "category": "Family",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "baba",
+            "synonyms": [
+                "baba",
+                "father",
+                "dad"
+            ],
+            "category": "Family",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kaka",
+            "synonyms": [
+                "kaka",
+                "brother"
+            ],
+            "category": "Family",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "dada",
+            "synonyms": [
+                "dada",
+                "sister"
+            ],
+            "category": "Family",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "rafiki",
+            "synonyms": [
+                "rafiki",
+                "friend",
+                "buddy"
+            ],
+            "category": "People",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "mtoto",
+            "synonyms": [
+                "mtoto",
+                "child",
+                "baby",
+                "kid"
+            ],
+            "category": "People",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mwalimu",
+            "synonyms": [
+                "mwalimu",
+                "teacher"
+            ],
+            "category": "Education",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    -0.2,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "movement_type": "up_down",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "shule",
+            "synonyms": [
+                "shule",
+                "school"
+            ],
+            "category": "Education",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "hospitali",
+            "synonyms": [
+                "hospitali",
+                "hospital"
+            ],
+            "category": "Health",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "daktari",
+            "synonyms": [
+                "daktari",
+                "doctor"
+            ],
+            "category": "Health",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    -0.2,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "movement_type": "up_down",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "maji",
+            "synonyms": [
+                "maji",
+                "water"
+            ],
+            "category": "Food",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "chakula",
+            "synonyms": [
+                "chakula",
+                "food",
+                "meal"
+            ],
+            "category": "Food",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "nyumbani",
+            "synonyms": [
+                "nyumbani",
+                "home",
+                "house"
+            ],
+            "category": "Places",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kazi",
+            "synonyms": [
+                "kazi",
+                "work",
+                "job"
+            ],
+            "category": "Daily life",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "pesa",
+            "synonyms": [
+                "pesa",
+                "money",
+                "cash"
+            ],
+            "category": "Daily life",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "pinch",
+                "finger_states": [
+                    0.25,
+                    0.25,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "nunua",
+            "synonyms": [
+                "nunua",
+                "buy",
+                "purchase",
+                "bought"
+            ],
+            "category": "Actions",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "pinch",
+                "finger_states": [
+                    0.25,
+                    0.25,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.08,
+                    -0.08,
+                    0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "saidia",
+            "synonyms": [
+                "saidia",
+                "help",
+                "assist"
+            ],
+            "category": "Actions",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    -0.2,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "movement_type": "up_down",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "soma",
+            "synonyms": [
+                "soma",
+                "read",
+                "study",
+                "learn"
+            ],
+            "category": "Actions",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.08,
+                    -0.08,
+                    0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "pika",
+            "synonyms": [
+                "pika",
+                "cook"
+            ],
+            "category": "Actions",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.08,
+                    -0.08,
+                    0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kula",
+            "synonyms": [
+                "kula",
+                "eat",
+                "eating",
+                "ate"
+            ],
+            "category": "Actions",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_o",
+                "finger_states": [
+                    0.2,
+                    0.45,
+                    0.45,
+                    0.45,
+                    0.45
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.08,
+                    -0.08,
+                    0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "lala",
+            "synonyms": [
+                "lala",
+                "sleep",
+                "sleeping"
+            ],
+            "category": "Actions",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "furahi",
+            "synonyms": [
+                "furahi",
+                "happy",
+                "happiness",
+                "furaha"
+            ],
+            "category": "Feelings",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.12,
+                    0.12,
+                    0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "huzuni",
+            "synonyms": [
+                "huzuni",
+                "sad",
+                "sadness"
+            ],
+            "category": "Feelings",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.6,
+                    0.65,
+                    0.65,
+                    0.65,
+                    0.65
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.12,
+                    0.12,
+                    0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "sad"
+            }
+        },
+        {
+            "word": "hujambo",
+            "synonyms": [
+                "hujambo",
+                "hello",
+                "greetings"
+            ],
+            "category": "Salamu na Heshima",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "wave",
+                "repetitions": 1,
+                "facial_expression": "smiling"
+            }
+        },
+        {
+            "word": "jambo",
+            "synonyms": [
+                "jambo",
+                "hello"
+            ],
+            "category": "Salamu na Heshima",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "wave",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "hamjambo",
+            "synonyms": [
+                "hamjambo",
+                "hello plural"
+            ],
+            "category": "Salamu na Heshima",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.2,
+                    0,
+                    0
+                ],
+                "movement_type": "sweep",
+                "repetitions": 1,
+                "facial_expression": "smiling"
+            }
+        },
+        {
+            "word": "kwa heri",
+            "synonyms": [
+                "kwa heri",
+                "goodbye",
+                "tutaonana"
+            ],
+            "category": "Salamu na Heshima",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "wave",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "karibu",
+            "synonyms": [
+                "karibu",
+                "welcome"
+            ],
+            "category": "Salamu na Heshima",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_palm",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.2,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    -0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "pull",
+                "repetitions": 1,
+                "facial_expression": "welcoming"
+            }
+        },
+        {
+            "word": "nzuri",
+            "synonyms": [
+                "nzuri",
+                "good",
+                "fine"
+            ],
+            "category": "Salamu na Heshima",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "thumbs_up",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "upward",
+                "repetitions": 1,
+                "facial_expression": "smiling"
+            }
+        },
+        {
+            "word": "mambo",
+            "synonyms": [
+                "mambo",
+                "poa"
+            ],
+            "category": "Salamu na Heshima",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_hand",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "wave",
+                "repetitions": 1,
+                "facial_expression": "casual"
+            }
+        },
+        {
+            "word": "familia",
+            "synonyms": [
+                "familia",
+                "family"
+            ],
+            "category": "Ndugu na Marafiki",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "f_shape",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0
+                ],
+                "movement_type": "circle",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mume",
+            "synonyms": [
+                "mume",
+                "husband"
+            ],
+            "category": "Ndugu na Marafiki",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "c_shape",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.3,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "forward",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mke",
+            "synonyms": [
+                "mke",
+                "wife"
+            ],
+            "category": "Ndugu na Marafiki",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "c_shape",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    -0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    -0.2,
+                    0
+                ],
+                "movement_type": "sweep",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "bibi",
+            "synonyms": [
+                "bibi",
+                "grandmother",
+                "grandma"
+            ],
+            "category": "Ndugu na Marafiki",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_5",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "arc",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "babu",
+            "synonyms": [
+                "babu",
+                "grandfather",
+                "grandpa"
+            ],
+            "category": "Ndugu na Marafiki",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_5",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.3,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "movement_type": "arc",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mzee",
+            "synonyms": [
+                "mzee",
+                "elder"
+            ],
+            "category": "Ndugu na Marafiki",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "beard_hand",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    -0.1,
+                    0
+                ],
+                "movement_type": "stroke",
+                "repetitions": 1,
+                "facial_expression": "respectful"
+            }
+        },
+        {
+            "word": "moja",
+            "synonyms": [
+                "moja",
+                "one",
+                "1"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mbili",
+            "synonyms": [
+                "mbili",
+                "two",
+                "2"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "v_shape",
+                "finger_states": [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "tatu",
+            "synonyms": [
+                "tatu",
+                "three",
+                "3"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "three_fingers",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "nne",
+            "synonyms": [
+                "nne",
+                "four",
+                "4"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "four_fingers",
+                "finger_states": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "tano",
+            "synonyms": [
+                "tano",
+                "five",
+                "5"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_5",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "sita",
+            "synonyms": [
+                "sita",
+                "six",
+                "6"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "six",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "saba",
+            "synonyms": [
+                "saba",
+                "seven",
+                "7"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "seven",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "nane",
+            "synonyms": [
+                "nane",
+                "eight",
+                "8"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "eight",
+                "finger_states": [
+                    1,
+                    1,
+                    0,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "tisa",
+            "synonyms": [
+                "tisa",
+                "nine",
+                "9"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "nine",
+                "finger_states": [
+                    1,
+                    0,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "static",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kumi",
+            "synonyms": [
+                "kumi",
+                "ten",
+                "10"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "thumbs_up",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "shake",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ishirini",
+            "synonyms": [
+                "ishirini",
+                "twenty",
+                "20"
+            ],
+            "category": "Alfabeti na Namba",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "open_5",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "open_close",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "soko",
+            "synonyms": [
+                "soko",
+                "market"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "s_shape",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "circular",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "duka",
+            "synonyms": [
+                "duka",
+                "shop",
+                "store"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.15,
+                    0,
+                    0
+                ],
+                "movement_type": "roof",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "bei",
+            "synonyms": [
+                "bei",
+                "price",
+                "cost"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "inquiring"
+            }
+        },
+        {
+            "word": "matunda",
+            "synonyms": [
+                "matunda",
+                "fruits"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "f_shape",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "twist",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ndizi",
+            "synonyms": [
+                "ndizi",
+                "banana"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "peel",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "chungwa",
+            "synonyms": [
+                "chungwa",
+                "orange"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "claw",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "movement_type": "squeeze",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "nanasi",
+            "synonyms": [
+                "nanasi",
+                "pineapple"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "movement_type": "twist_cheek",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "parachichi",
+            "synonyms": [
+                "parachichi",
+                "avocado"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "scoop",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mboga",
+            "synonyms": [
+                "mboga",
+                "vegetables"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "chop",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "viazi",
+            "synonyms": [
+                "viazi",
+                "potatoes"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "v_shape",
+                "finger_states": [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "tap_back",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "nyama",
+            "synonyms": [
+                "nyama",
+                "meat"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "pinch",
+                "finger_states": [
+                    1,
+                    1,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "pinch_skin",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "samaki",
+            "synonyms": [
+                "samaki",
+                "fish"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.2,
+                    0,
+                    0
+                ],
+                "movement_type": "swim",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "maziwa",
+            "synonyms": [
+                "maziwa",
+                "milk"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "fist",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    -0.1,
+                    0
+                ],
+                "movement_type": "milking",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mkate",
+            "synonyms": [
+                "mkate",
+                "bread"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0.1,
+                    0,
+                    0
+                ],
+                "movement_type": "slice",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "sukari",
+            "synonyms": [
+                "sukari",
+                "sugar"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "rub_chin",
+                "repetitions": 1,
+                "facial_expression": "sweet"
+            }
+        },
+        {
+            "word": "chumvi",
+            "synonyms": [
+                "chumvi",
+                "salt"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "v_shape",
+                "finger_states": [
+                    0,
+                    1,
+                    1,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "tap_tongue",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "chai",
+            "synonyms": [
+                "chai",
+                "tea"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "f_shape",
+                "finger_states": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "stir",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kahawa",
+            "synonyms": [
+                "kahawa",
+                "coffee"
+            ],
+            "category": "Kwenda Sokoni na Dukani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "s_shape",
+                "finger_states": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0,
+                    0,
+                    0
+                ],
+                "end_pos": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "movement_type": "grind",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "nyumba",
+            "synonyms": [
+                "nyumba",
+                "house",
+                "home"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "roof",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "arc",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "chumba",
+            "synonyms": [
+                "chumba",
+                "room"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kitanda",
+            "synonyms": [
+                "kitanda",
+                "bed"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_palm",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.2,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "meza",
+            "synonyms": [
+                "meza",
+                "table"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.2,
+                    -0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.2,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kiti",
+            "synonyms": [
+                "kiti",
+                "chair"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "curved_fingers",
+                "finger_states": [
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "downward",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mlango",
+            "synonyms": [
+                "mlango",
+                "door"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.2,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "wave",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "dirisha",
+            "synonyms": [
+                "dirisha",
+                "window"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "upDown",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "jiko",
+            "synonyms": [
+                "jiko",
+                "kitchen",
+                "stove"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_5",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "moto",
+            "synonyms": [
+                "moto",
+                "fire"
+            ],
+            "category": "Msamiati wa Nyumbani",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_5",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "wave",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "supu",
+            "synonyms": [
+                "supu",
+                "soup"
+            ],
+            "category": "Vyakula",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.7,
+                    0.7,
+                    0.7,
+                    0.7,
+                    0.7
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "wali",
+            "synonyms": [
+                "wali",
+                "rice"
+            ],
+            "category": "Vyakula",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_o",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ugali",
+            "synonyms": [
+                "ugali",
+                "maize porridge"
+            ],
+            "category": "Vyakula",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "maharage",
+            "synonyms": [
+                "maharage",
+                "beans"
+            ],
+            "category": "Vyakula",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "pinch",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "tanzania",
+            "synonyms": [
+                "tanzania",
+                "tz"
+            ],
+            "category": "Maeneo ya Tanzania",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "t_shape",
+                "finger_states": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "arc",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "dar es salaam",
+            "synonyms": [
+                "dar es salaam",
+                "dar"
+            ],
+            "category": "Maeneo ya Tanzania",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "d_shape",
+                "finger_states": [
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "dodoma",
+            "synonyms": [
+                "dodoma"
+            ],
+            "category": "Maeneo ya Tanzania",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "d_shape",
+                "finger_states": [
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "zanzibar",
+            "synonyms": [
+                "zanzibar",
+                "unguja"
+            ],
+            "category": "Maeneo ya Tanzania",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "z_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "wave",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "arusha",
+            "synonyms": [
+                "arusha"
+            ],
+            "category": "Maeneo ya Tanzania",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "a_shape",
+                "finger_states": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mwanza",
+            "synonyms": [
+                "mwanza"
+            ],
+            "category": "Maeneo ya Tanzania",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "m_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mlima",
+            "synonyms": [
+                "mlima",
+                "mountain"
+            ],
+            "category": "Mazingira",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    -0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "movement_type": "upDown",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ziwa",
+            "synonyms": [
+                "ziwa",
+                "lake"
+            ],
+            "category": "Mazingira",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "cupped",
+                "finger_states": [
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "bahari",
+            "synonyms": [
+                "bahari",
+                "sea",
+                "ocean"
+            ],
+            "category": "Mazingira",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    -0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "wave",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mto",
+            "synonyms": [
+                "mto",
+                "river"
+            ],
+            "category": "Mazingira",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "index_point",
+                "finger_states": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.2,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.2,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "forward",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "haki",
+            "synonyms": [
+                "haki",
+                "rights",
+                "justice"
+            ],
+            "category": "Haki za Watoto",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "index_point",
+                "finger_states": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "dawa",
+            "synonyms": [
+                "dawa",
+                "medicine",
+                "drug"
+            ],
+            "category": "Afya",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "pinch",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mgonjwa",
+            "synonyms": [
+                "mgonjwa",
+                "patient",
+                "sick"
+            ],
+            "category": "Afya",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 1,
+                "facial_expression": "sad"
+            }
+        },
+        {
+            "word": "hasira",
+            "synonyms": [
+                "hasira",
+                "angry",
+                "anger"
+            ],
+            "category": "Kujieleza",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "claw",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "upDown",
+                "repetitions": 1,
+                "facial_expression": "angry"
+            }
+        },
+        {
+            "word": "hofu",
+            "synonyms": [
+                "hofu",
+                "fear",
+                "scared"
+            ],
+            "category": "Kujieleza",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "open_5",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "wave",
+                "repetitions": 2,
+                "facial_expression": "sad"
+            }
+        },
+        {
+            "word": "upendo",
+            "synonyms": [
+                "upendo",
+                "love"
+            ],
+            "category": "Kujieleza",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "crossed_arms",
+                "finger_states": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "staticPose",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "amani",
+            "synonyms": [
+                "amani",
+                "peace"
+            ],
+            "category": "Kujieleza",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "arc",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "mwanafunzi",
+            "synonyms": [
+                "mwanafunzi",
+                "student",
+                "pupil"
+            ],
+            "category": "Shuleni na Michezo",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "mpira",
+            "synonyms": [
+                "mpira",
+                "ball",
+                "football",
+                "soccer"
+            ],
+            "category": "Shuleni na Michezo",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "claw",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "mchezo",
+            "synonyms": [
+                "mchezo",
+                "game",
+                "sport"
+            ],
+            "category": "Shuleni na Michezo",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "a_shape",
+                "finger_states": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "mungu",
+            "synonyms": [
+                "mungu",
+                "god"
+            ],
+            "category": "Dini",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.3,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.4,
+                    0.0
+                ],
+                "movement_type": "upDown",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kanisa",
+            "synonyms": [
+                "kanisa",
+                "church"
+            ],
+            "category": "Dini",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "c_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "arc",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "msikiti",
+            "synonyms": [
+                "msikiti",
+                "mosque"
+            ],
+            "category": "Dini",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "sala",
+            "synonyms": [
+                "sala",
+                "prayer"
+            ],
+            "category": "Dini",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "jua",
+            "synonyms": [
+                "jua",
+                "sun"
+            ],
+            "category": "Mazingira na Hali ya Hewa",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "c_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.3,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.3,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "mvua",
+            "synonyms": [
+                "mvua",
+                "rain"
+            ],
+            "category": "Mazingira na Hali ya Hewa",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "open_5",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "downward",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "upepo",
+            "synonyms": [
+                "upepo",
+                "wind"
+            ],
+            "category": "Mazingira na Hali ya Hewa",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "open_5",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "wave",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mti",
+            "synonyms": [
+                "mti",
+                "tree"
+            ],
+            "category": "Mazingira na Hali ya Hewa",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.2,
+                    0.0
+                ],
+                "movement_type": "upDown",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "barabara",
+            "synonyms": [
+                "barabara",
+                "road",
+                "street"
+            ],
+            "category": "Mjini na Ofisi",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.2,
+                    -0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.2,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "forward",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "gari",
+            "synonyms": [
+                "gari",
+                "car"
+            ],
+            "category": "Mjini na Ofisi",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "c_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ofisi",
+            "synonyms": [
+                "ofisi",
+                "office"
+            ],
+            "category": "Mjini na Ofisi",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "o_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kompyuta",
+            "synonyms": [
+                "kompyuta",
+                "computer"
+            ],
+            "category": "Mjini na Ofisi",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "simu",
+            "synonyms": [
+                "simu",
+                "phone"
+            ],
+            "category": "Mjini na Ofisi",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "y_shape",
+                "finger_states": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.1,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "smile"
+            }
+        },
+        {
+            "word": "bunge",
+            "synonyms": [
+                "bunge",
+                "parliament"
+            ],
+            "category": "Bunge na Mahakama",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "b_shape",
+                "finger_states": [
+                    0.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "mahakama",
+            "synonyms": [
+                "mahakama",
+                "court"
+            ],
+            "category": "Bunge na Mahakama",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "sheria",
+            "synonyms": [
+                "sheria",
+                "law"
+            ],
+            "category": "Bunge na Mahakama",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "l_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "downward",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "polisi",
+            "synonyms": [
+                "polisi",
+                "police"
+            ],
+            "category": "Bunge na Mahakama",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "c_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.1,
+                    0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.2,
+                    0.0
+                ],
+                "movement_type": "tap",
+                "repetitions": 2,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kubwa",
+            "synonyms": [
+                "kubwa",
+                "big",
+                "large"
+            ],
+            "category": "Sifa za Vitu",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.2,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ndogo",
+            "synonyms": [
+                "ndogo",
+                "small",
+                "little"
+            ],
+            "category": "Sifa za Vitu",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "pinch",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "movement_type": "staticPose",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ndefu",
+            "synonyms": [
+                "ndefu",
+                "tall",
+                "long"
+            ],
+            "category": "Sifa za Vitu",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "index_point",
+                "finger_states": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    -0.2,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.3,
+                    0.0
+                ],
+                "movement_type": "upDown",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "fupi",
+            "synonyms": [
+                "fupi",
+                "short"
+            ],
+            "category": "Sifa za Vitu",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "flat_hand",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    -0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "sideToSide",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "leo",
+            "synonyms": [
+                "leo",
+                "today"
+            ],
+            "category": "Nyakati na Siku",
+            "hand_config": {
+                "dominant_hand": "both",
+                "two_handed": true,
+                "handshape": "y_shape",
+                "finger_states": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    -0.1,
+                    0.0
+                ],
+                "movement_type": "downward",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "kesho",
+            "synonyms": [
+                "kesho",
+                "tomorrow"
+            ],
+            "category": "Nyakati na Siku",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "a_shape",
+                "finger_states": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.1,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.2,
+                    0.2,
+                    0.0
+                ],
+                "movement_type": "arc",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "jana",
+            "synonyms": [
+                "jana",
+                "yesterday"
+            ],
+            "category": "Nyakati na Siku",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "y_shape",
+                "finger_states": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.2,
+                    0.1,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "backward",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "jumatatu",
+            "synonyms": [
+                "jumatatu",
+                "monday"
+            ],
+            "category": "Nyakati na Siku",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "m_shape",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "ijumaa",
+            "synonyms": [
+                "ijumaa",
+                "friday"
+            ],
+            "category": "Nyakati na Siku",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "i_shape",
+                "finger_states": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "jumamosi",
+            "synonyms": [
+                "jumamosi",
+                "saturday"
+            ],
+            "category": "Nyakati na Siku",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "s_shape",
+                "finger_states": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "circular",
+                "repetitions": 1,
+                "facial_expression": "neutral"
+            }
+        },
+        {
+            "word": "jumapili",
+            "synonyms": [
+                "jumapili",
+                "sunday"
+            ],
+            "category": "Nyakati na Siku",
+            "hand_config": {
+                "dominant_hand": "right",
+                "two_handed": false,
+                "handshape": "open_5",
+                "finger_states": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "motion": {
+                "start_pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "end_pos": [
+                    0.0,
+                    0.1,
+                    0.0
+                ],
+                "movement_type": "wave",
+                "repetitions": 1,
+                "facial_expression": "smile"
+            }
+        }
+    ]
+}

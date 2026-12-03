@@ -1,0 +1,51 @@
+name: idmphi_app
+description: "Inclusive Digital Meeting Platform for Persons with Hearing Impairment (IDMPHI) - Tanzanian Sign Language (TSL) & Live Subtitles"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+  flutter: '>=3.44.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+  provider: ^6.1.2
+  jitsi_meet_flutter_sdk: ^13.3.0
+  camera: ^0.12.2
+  file_picker: ^13.4.1
+  audioplayers: ^6.1.0
+  record: ^7.2.0
+  path_provider: ^2.1.2
+  path: ^1.9.1
+  sqflite: ^2.4.2
+  sqflite_common_ffi_web: ^1.2.2
+  just_audio: ^0.10.6
+  uuid: ^4.6.0
+  web: ^1.1.2
+  sqflite_common_ffi: ^2.4.7
+  just_audio_windows: ^0.2.3
+  url_launcher: ^6.3.3
+  speech_to_text: ^7.5.0
+  hand_landmarker: ^3.1.0
+  flutter_tts: ^4.2.3
+  google_mlkit_translation: ^1.0.3
+  translator: 1.0.4+1
+  file_saver: ^0.7.0
+  flutter_secure_storage: ^11.2.0
+  crypto: ^3.0.6
+  encrypt: ^5.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tsl_dictionary.json
+    - assets/signs/
