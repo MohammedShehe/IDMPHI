@@ -1,5 +1,6 @@
 // ignore: deprecated_member_use
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
 import '../models/meeting_model.dart';
@@ -79,7 +80,9 @@ class _HomeScreenState extends State<HomeScreen> {
 
     try {
       await auth.signOut();
-      if (mounted) Navigator.pushReplacementNamed(context, '/login');
+      if (mounted) {
+        Navigator.pushNamedAndRemoveUntil(context, '/login', (route) => false);
+      }
     } catch (error) {
       FlutterError.reportError(
         FlutterErrorDetails(
@@ -101,8 +104,46 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
+  DateTime? _lastBackPress;
+
+  /// The home screen is the root: ask for a second back press before the app
+  /// closes instead of exiting immediately.
+  void _handleRootBack() {
+    final now = DateTime.now();
+    final last = _lastBackPress;
+    if (last != null && now.difference(last) < const Duration(seconds: 2)) {
+      SystemNavigator.pop();
+      return;
+    }
+    _lastBackPress = now;
+    final language = context.read<LanguageProvider>();
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(
+          duration: const Duration(seconds: 2),
+          content: Text(
+            language.t(
+              'Bonyeza tena kurudi nyuma ili kufunga app.',
+              'Press back again to close the app.',
+            ),
+          ),
+        ),
+      );
+  }
+
   @override
   Widget build(BuildContext context) {
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _handleRootBack();
+      },
+      child: _buildHome(context),
+    );
+  }
+
+  Widget _buildHome(BuildContext context) {
     final auth = context.watch<AuthProvider>();
     final meetings = context.watch<MeetingProvider>();
     final language = context.watch<LanguageProvider>();

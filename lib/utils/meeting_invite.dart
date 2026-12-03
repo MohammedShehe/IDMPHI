@@ -22,7 +22,8 @@ Future<void> openLiveMeeting(
   Meeting meeting, {
   String? displayName,
 }) async {
-  final serverHost = context.read<MeetingProvider>().jitsiServerHost;
+  final meetingProvider = context.read<MeetingProvider>();
+  final serverHost = meetingProvider.jitsiServerHost;
   final uri = Uri.parse(getMeetingInviteLink(meeting, serverHost: serverHost));
   final language = Provider.of<LanguageProvider>(context, listen: false);
   try {
@@ -47,6 +48,23 @@ Future<void> openLiveMeeting(
           userInfo: JitsiMeetUserInfo(
             displayName: displayName ?? language.t('Mgeni', 'Guest'),
           ),
+        ),
+        // Keeps the in-app participant list in step with the real call.
+        JitsiMeetEventListener(
+          participantJoined: (email, name, role, participantId) {
+            if (participantId == null) return;
+            meetingProvider.remoteParticipantJoined(
+              participantId,
+              name ?? email ?? '',
+            );
+          },
+          participantLeft: (participantId) {
+            if (participantId == null) return;
+            meetingProvider.remoteParticipantLeft(participantId);
+          },
+          conferenceTerminated: (url, error) {
+            meetingProvider.clearRemoteParticipants();
+          },
         ),
       );
       return;

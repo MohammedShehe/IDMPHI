@@ -86,7 +86,7 @@ void main() {
 
       expect(
         provider.participants
-            .firstWhere((participant) => participant.id == 'p3')
+            .firstWhere((participant) => participant.id == selfParticipantId)
             .name,
         'Amina Ally (Wewe)',
       );
@@ -140,23 +140,22 @@ void main() {
       );
     });
 
-    test('tracks local hand-raise queue and local interpreter pin', () {
+    test('tracks hand-raise queue and pins remote participants', () {
       final provider = MeetingProvider();
-      final interpreter = provider.participants.firstWhere(
-        (participant) => participant.id == 'p1',
-      );
-      final host = provider.participants.firstWhere(
-        (participant) => participant.id == 'p2',
-      );
+      expect(provider.participants.single.id, selfParticipantId);
+      provider.remoteParticipantJoined('r1', 'Amina');
+      final remote = provider.participants.firstWhere((p) => p.id == 'r1');
 
       provider.toggleHandRaise();
-      expect(provider.raisedHandQueue.single.id, 'p3');
+      expect(provider.raisedHandQueue.single.id, selfParticipantId);
       provider.toggleHandRaise();
       expect(provider.raisedHandQueue, isEmpty);
 
-      provider.pinInterpreter(host);
-      expect(provider.pinnedInterpreter?.id, host.id);
-      expect(interpreter.isPinnedInterpreter, isFalse);
+      provider.pinInterpreter(remote);
+      expect(provider.pinnedInterpreter?.id, 'r1');
+
+      provider.remoteParticipantLeft('r1');
+      expect(provider.participants.length, 1);
     });
 
     test('rejects links from a different meeting service', () {

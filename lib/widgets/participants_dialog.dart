@@ -71,12 +71,13 @@ class ParticipantsDialog extends StatelessWidget {
                               Expanded(
                                 child: Text(
                                   language.t(
-                                    'Orodha hii ni ya ndani tu na haisawazishwi na washiriki wa Jitsi. '
-                                        'Udhibiti wa waiting room, kunyamazisha wote na kufunga mkutano '
-                                        'haujaunganishwa kwenye seva.',
-                                    'This is a local-only list and is not synced with Jitsi participants. '
-                                        'Waiting room, mute-all, and meeting-lock controls are not connected '
-                                        'to a meeting server.',
+                                    'Kwenye simu, orodha hii inaonyesha washiriki walio kwenye simu ya Jitsi. '
+                                        'Kwenye kompyuta na Web simu hufunguka kwenye kivinjari, kwa hivyo orodha '
+                                        'kamili iko kwenye dirisha la Jitsi. Vidhibiti vya mwenyeji (kunyamazisha wote, '
+                                        'kufunga mkutano) viko kwenye Jitsi.',
+                                    'On phones this list shows the people in the Jitsi call. '
+                                        'On desktop and Web the call opens in your browser, so the full list is in '
+                                        'the Jitsi window. Host controls (mute all, lock meeting) are in Jitsi.',
                                   ),
                                   style: const TextStyle(
                                     color: AppColors.muted,
@@ -89,36 +90,6 @@ class ParticipantsDialog extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 8),
-                      Text(
-                        language.t('Vitendo vya mwenyeji', 'Host actions'),
-                        style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                          color: AppColors.ink,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
-                      const SizedBox(height: 6),
-                      Wrap(
-                        spacing: 8,
-                        runSpacing: 4,
-                        children: [
-                          _unavailableAction(
-                            language.t('Waiting room', 'Waiting room'),
-                            Icons.meeting_room_outlined,
-                          ),
-                          _unavailableAction(
-                            language.t('Nyamazisha wote', 'Mute all'),
-                            Icons.mic_off_outlined,
-                          ),
-                          _unavailableAction(
-                            language.t('Funga mkutano', 'Lock meeting'),
-                            Icons.lock_outline,
-                          ),
-                          _unavailableAction(
-                            language.t('Kura na maswali', 'Polls and Q&A'),
-                            Icons.how_to_vote_outlined,
-                          ),
-                        ],
-                      ),
                       const SizedBox(height: 8),
                       if (meeting.activeMeeting != null)
                         OutlinedButton.icon(
@@ -240,14 +211,6 @@ class ParticipantsDialog extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-
-  Widget _unavailableAction(String label, IconData icon) {
-    return OutlinedButton.icon(
-      onPressed: null,
-      icon: Icon(icon, size: 18),
-      label: Text(label),
     );
   }
 }

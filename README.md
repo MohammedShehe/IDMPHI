@@ -51,3 +51,10 @@ flutter test
 
 ### Rebuilding the sign library
 `tools/` contains the Python scripts used to cut the sign illustrations out of the TSL PDFs (`extract_signs.py`, `build_manifest.py`, `select.py`, `pack.py`).
+
+## Navigation and meeting roster
+
+- Home is the root screen: pressing back shows "press back again to close", and logging out clears the history so back can never return to a signed-in screen.
+- In the meeting room, back asks for confirmation before leaving, then returns to the previous screen (or Home if there is none).
+- The participant list starts with only you. On Android/iOS it is filled from the real Jitsi roster and cleared when the call ends. Host controls (mute/remove) are in the Jitsi toolbar.
+- Chat and screen-share previews are device-local; syncing them between users needs a backend.

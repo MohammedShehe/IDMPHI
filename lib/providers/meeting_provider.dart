@@ -13,6 +13,9 @@ import '../models/chat_message.dart';
 import '../services/local_chat_database.dart';
 import '../services/caption_translation_service.dart';
 
+/// Id of the local user inside [MeetingProvider.participants].
+const String selfParticipantId = 'p3';
+
 class MeetingProvider with ChangeNotifier {
   static const defaultJitsiServerHost = defaultJitsiHost;
   static const _jitsiServerSettingKey = 'jitsi_server_host';
@@ -34,7 +37,7 @@ class MeetingProvider with ChangeNotifier {
 
   static const _uuid = Uuid();
   final List<Meeting> _recentMeetings = [];
-  String _currentUserName = 'Abdul Majid';
+  String _currentUserName = 'Mgeni';
   String _jitsiServerHost = defaultJitsiServerHost;
 
   Meeting? _activeMeeting;
@@ -95,35 +98,15 @@ class MeetingProvider with ChangeNotifier {
     notifyListeners();
   }
 
+  /// The roster starts with only the local user. Remote people are added
+  /// from the live Jitsi conference events (Android and iOS).
   final List<Participant> _participants = [
     Participant(
-      id: 'p1',
-      name: 'Mkalimani TSL',
-      role: UserRole.interpreter,
-      signLanguageType: SignLanguageType.tsl,
-      isPinnedInterpreter: true,
-      avatarColorValue: 0xFFFFD54F,
-    ),
-    Participant(
-      id: 'p2',
-      name: 'Prof. Bakari (Host)',
-      role: UserRole.host,
-      isSpeaking: true,
-      avatarColorValue: 0xFF1976D2,
-    ),
-    Participant(
-      id: 'p3',
-      name: 'Abdul Majid (Wewe)',
-      role: UserRole.deafUser,
-      isMuted: true,
-      avatarColorValue: 0xFF388E3C,
-    ),
-    Participant(
-      id: 'p4',
-      name: 'Dr. Amina Ally',
+      id: selfParticipantId,
+      name: 'Wewe',
       role: UserRole.participant,
       isMuted: true,
-      avatarColorValue: 0xFF7B1FA2,
+      avatarColorValue: 0xFF388E3C,
     ),
   ];
 
@@ -262,13 +245,44 @@ class MeetingProvider with ChangeNotifier {
 
   void updateCurrentUserName(String name) {
     _currentUserName = name.trim();
-    final index = _participants.indexWhere((p) => p.id == 'p3');
+    final index = _participants.indexWhere((p) => p.id == selfParticipantId);
     if (index != -1) {
       _participants[index] = _participants[index].copyWith(
         name: '$_currentUserName (Wewe)',
       );
       notifyListeners();
     }
+  }
+
+  /// Adds a person reported by the live conference (ignored if known).
+  void remoteParticipantJoined(String id, String name) {
+    if (_participants.any((participant) => participant.id == id)) return;
+    const colors = [0xFF1976D2, 0xFF7B1FA2, 0xFFE65100, 0xFF00838F, 0xFFD81B60];
+    _participants.add(
+      Participant(
+        id: id,
+        name: name.trim().isEmpty ? 'Mgeni' : name.trim(),
+        role: UserRole.participant,
+        avatarColorValue: colors[_participants.length % colors.length],
+        isMuted: false,
+      ),
+    );
+    notifyListeners();
+  }
+
+  void clearRemoteParticipants() {
+    _participants.removeWhere(
+      (participant) => participant.id != selfParticipantId,
+    );
+    _raisedHandQueue.removeWhere((id) => id != selfParticipantId);
+    notifyListeners();
+  }
+
+  void remoteParticipantLeft(String id) {
+    if (id == selfParticipantId) return;
+    _participants.removeWhere((participant) => participant.id == id);
+    _raisedHandQueue.remove(id);
+    notifyListeners();
   }
 
   void addParticipant(String name, {UserRole role = UserRole.participant}) {
@@ -329,7 +343,7 @@ class MeetingProvider with ChangeNotifier {
     String message, {
     String senderId = 'user_self',
     String meetingId = 'active_room',
-    String senderName = 'Abdul Majid',
+    String senderName = 'Mgeni',
     String? messageId,
     bool isNote = false,
     String recipientType = 'everyone',
@@ -496,7 +510,15 @@ class MeetingProvider with ChangeNotifier {
 
   void leaveMeeting() {
     _activeMeeting = null;
+    _participants.removeWhere(
+      (participant) => participant.id != selfParticipantId,
+    );
+    _raisedHandQueue.removeWhere((id) => id != selfParticipantId);
+    for (final participant in _participants) {
+      participant.isPinnedInterpreter = false;
+    }
     stopSharing();
+    notifyListeners();
   }
 
   void toggleMic() {
@@ -523,7 +545,7 @@ class MeetingProvider with ChangeNotifier {
   void toggleHandRaise() {
     _isHandRaised = !_isHandRaised;
     final self = _participants.firstWhere(
-      (participant) => participant.id == 'p3',
+      (participant) => participant.id == selfParticipantId,
       orElse: () => _participants.first,
     );
     if (_isHandRaised) {
@@ -823,7 +845,7 @@ class MeetingProvider with ChangeNotifier {
 
   void _updateSelfState() {
     final self = _participants.firstWhere(
-      (p) => p.id == 'p3',
+      (p) => p.id == selfParticipantId,
       orElse: () => _participants[0],
     );
     final index = _participants.indexOf(self);

@@ -37,10 +37,52 @@ class _MeetingRoomScreenState extends State<MeetingRoomScreen> {
   Future<void> _leaveMeeting() async {
     final provider = Provider.of<MeetingProvider>(context, listen: false);
     final navigator = Navigator.of(context);
-    await provider.closeMeetingChat();
+    try {
+      await provider.closeMeetingChat();
+    } catch (error) {
+      debugPrint('Could not close the meeting chat: $error');
+    }
     provider.leaveMeeting();
     if (!mounted) return;
-    navigator.pop();
+    // Return to wherever the user came from (home or interpreter portal);
+    // fall back to home if this screen was opened directly.
+    if (navigator.canPop()) {
+      navigator.pop();
+    } else {
+      navigator.pushReplacementNamed('/home');
+    }
+  }
+
+  /// Handles the system/gesture back button and the app bar arrow.
+  Future<void> _handleBack() async {
+    if (!_hasJoined) {
+      await _leaveMeeting();
+      return;
+    }
+    final language = context.read<LanguageProvider>();
+    final leave = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(language.t('Ondoka kwenye mkutano?', 'Leave the meeting?')),
+        content: Text(
+          language.t(
+            'Utarudi kwenye skrini ya awali. Chat na manukuu yaliyohifadhiwa yatabaki kwenye kifaa hiki.',
+            'You will return to the previous screen. Saved chat and captions stay on this device.',
+          ),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(language.t('Baki', 'Stay')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: Text(language.t('Ondoka', 'Leave')),
+          ),
+        ],
+      ),
+    );
+    if (leave == true && mounted) await _leaveMeeting();
   }
 
   Future<void> _joinChat() async {
@@ -71,6 +113,16 @@ class _MeetingRoomScreenState extends State<MeetingRoomScreen> {
 
   @override
   Widget build(BuildContext context) {
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _handleBack();
+      },
+      child: _buildScreen(context),
+    );
+  }
+
+  Widget _buildScreen(BuildContext context) {
     final meetingProv = Provider.of<MeetingProvider>(context);
     final meeting = meetingProv.activeMeeting;
     final language = context.watch<LanguageProvider>();
@@ -92,7 +144,7 @@ class _MeetingRoomScreenState extends State<MeetingRoomScreen> {
           leading: IconButton(
             tooltip: language.t('Rudi', 'Back'),
             icon: const Icon(Icons.arrow_back),
-            onPressed: _leaveMeeting,
+            onPressed: _handleBack,
           ),
           actions: [
             if (meeting != null)
@@ -357,7 +409,8 @@ class _MeetingRoomScreenState extends State<MeetingRoomScreen> {
                           Icons.arrow_back,
                           color: AppColors.ink,
                         ),
-                        onPressed: _leaveMeeting,
+                        tooltip: language.t('Rudi', 'Back'),
+                        onPressed: _handleBack,
                       ),
                       Expanded(
                         child: Column(
@@ -378,8 +431,8 @@ class _MeetingRoomScreenState extends State<MeetingRoomScreen> {
                             ),
                             Text(
                               language.t(
-                                'Paneli ya ndani • ID: ${meeting?.id ?? "—"}',
-                                'Local panel • ID: ${meeting?.id ?? "—"}',
+                                'Paneli ya mkutano • ID: ${meeting?.id ?? "—"}',
+                                'Meeting panel • ID: ${meeting?.id ?? "—"}',
                               ),
                               style: const TextStyle(
                                 color: AppColors.teal,
@@ -455,10 +508,10 @@ class _MeetingRoomScreenState extends State<MeetingRoomScreen> {
                   ),
                   child: Text(
                     language.t(
-                      'Paneli hii na orodha ya washiriki ni za ndani tu; '
-                          'hazidhibiti mkutano wa Jitsi.',
-                      'This local panel and participant list do not control '
-                          'the Jitsi meeting.',
+                      'Sauti na video ziko kwenye Jitsi; paneli hii ina chat, manukuu, '
+                          'alama za TSL na orodha ya washiriki.',
+                      'Audio and video run in Jitsi; this panel has chat, captions, '
+                          'TSL signs and the participant list.',
                     ),
                     textAlign: TextAlign.center,
                     style: const TextStyle(

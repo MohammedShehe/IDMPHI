@@ -16,7 +16,7 @@ class VideoTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final meetingProv = Provider.of<MeetingProvider>(context);
-    final isLocalUser = (participant.id == 'p3');
+    final isLocalUser = (participant.id == selfParticipantId);
     final showLiveCamera =
         isLocalUser &&
         participant.isVideoOn &&
